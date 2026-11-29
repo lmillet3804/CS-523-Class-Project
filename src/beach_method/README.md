@@ -34,7 +34,7 @@ Every rule shows a decline with its interval below zero. The size depends on the
 - **The decline is mainly in flock size.** The chance of seeing any Sanderling on a standard checklist stays about 0.6–0.8; the number seen falls from about 30–45 (2012–13) to about 10 (2024–26).
 - **The decline is steepest in the early, thinly sampled winters:** about −14% per year over 2012–2019 and −6% over 2016–2026 (keyword rule). Leaving out any single winter gives −6.4% to −8.0%.
 - **About 93% of winter keyword-beach checklists come from 14 hotspots.** Their pins often sit in parking lots, so labelling those hotspots by hand would matter more than any distance rule.
-- **The model's seed noise is about ±0.3 points at Dauphin Island,** so smaller differences between rules are not meaningful. Results used to depend on the order rows came back from the database; that is fixed in `sanderling_pipeline.run_draws`.
+- **The model's seed noise is about ±0.3 points at Dauphin Island,** so smaller differences between rules are not meaningful. Results used to depend on the order rows came back from the database; that is fixed in `trend_pipeline.run_draws`.
 
 ## Files
 

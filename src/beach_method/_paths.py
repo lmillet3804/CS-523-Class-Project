@@ -6,6 +6,6 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
 
-import sanderling_pipeline as sp  # noqa: E402
+import trend_pipeline as sp  # noqa: E402
 
 sp.RESULTS_DIR = sp.RESULTS_DIR / "beach_method"

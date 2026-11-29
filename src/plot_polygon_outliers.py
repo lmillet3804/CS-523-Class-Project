@@ -17,7 +17,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib.path import Path as MplPath
 
-import sanderling_pipeline as sp
+import trend_pipeline as sp
 
 INK, MUTED, GRID, INSIDE = "#1a1a1a", "#666666", "#e6e6e6", "#c4c4c4"
 # name -> (colour, marker, relative size). Mutually exclusive; drawn in this order, rarest on top.
@@ -35,9 +35,9 @@ def main() -> None:
     assert feature["geometry"]["type"] == "Polygon"
     ring = np.array(feature["geometry"]["coordinates"][0])
 
-    with duckdb.connect(str(sp.SAND_DB), read_only=True) as con:
-        d = con.sql("""SELECT c.locality_id, l.locality, l.lon, l.lat, c.season, c.habitat_class, c.detected
-                       FROM checklists c JOIN locality_habitat l USING (locality_id)""").df()
+    with duckdb.connect(str(sp.DB), read_only=True) as con:
+        d = con.sql(f"""SELECT c.locality_id, l.locality, l.lon, l.lat, c.season, c.habitat_class, c.detected
+                        FROM ({sp.species_sql("Calidris alba")}) c JOIN locality_habitat l USING (locality_id)""").df()
         total = con.sql("SELECT count(*) FROM checklists").fetchall()[0][0]
     assert len(d) == total, "some checklists have no location"
 

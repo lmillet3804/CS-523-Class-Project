@@ -19,7 +19,7 @@ import numpy as np
 import pandas as pd
 
 import _paths  # noqa: F401  (must come first: finds src/ and redirects outputs)
-import sanderling_pipeline as sp
+import trend_pipeline as sp
 import shoreline_habitat as sh
 
 N = 120

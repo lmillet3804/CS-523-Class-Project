@@ -14,12 +14,12 @@ import numpy as np
 import pandas as pd
 
 import _paths  # noqa: F401  (must come first: finds src/ and redirects outputs)
-import sanderling_pipeline as sp
+import trend_pipeline as sp
 import shoreline_habitat as sh
 import habitat_review as hr
 from ontario_process import analysis as an
 
-B = int(os.getenv("SANDERLING_B", 200))
+B = int(os.getenv("TREND_B", 200))
 SEASONS = ("winter", "fall")
 PARTS = "report_habitat_parts"          # one file per fit; a rerun skips fits already done
 
@@ -65,7 +65,7 @@ def drop_one_year(d: pd.DataFrame, season: str, habitat, seeds=range(1, 6)) -> p
 
 def _job(args):
     season, rule = args
-    df, loc = sp.load_table(), sh.localities("dauphin")
+    df, loc = sp.load_species("sanderling"), sh.localities("dauphin")
     d, habitat = next((d, h) for r, d, h in datasets(df, loc, season) if r == rule)
     info, ann = an.run_site(d, season, B=B, habitat=habitat)
     out = {"summary": pd.DataFrame([{"rule": rule, **info}]), "annual": ann.assign(rule=rule, season=season),
@@ -92,7 +92,7 @@ def pin_summary(df, loc) -> pd.DataFrame:
 
 
 def main() -> None:
-    df, loc = sp.load_table(), sh.localities("dauphin")
+    df, loc = sp.load_species("sanderling"), sh.localities("dauphin")
     sp.save_csv(pin_summary(df, loc), "report_habitat_pins.csv")
     jobs = [(season, rule) for season in SEASONS for rule, _, _ in datasets(df, loc, season)]
     done = {p.name for p in (sp.RESULTS_DIR / PARTS).glob("*_summary.csv")} if (sp.RESULTS_DIR / PARTS).exists() else set()

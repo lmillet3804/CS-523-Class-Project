@@ -16,12 +16,12 @@ import numpy as np
 import pandas as pd
 
 import _paths  # noqa: F401  (must come first: finds src/ and redirects outputs)
-import sanderling_pipeline as sp
+import trend_pipeline as sp
 import shoreline_habitat as sh
 import habitat_review as hr
 from ontario_process import analysis as an
 
-B = int(os.getenv("SANDERLING_B", 200))
+B = int(os.getenv("TREND_B", 200))
 POLYGON = _paths.HERE / "reference" / "dauphin_island_woods.geojson"
 
 
@@ -42,7 +42,7 @@ def versions(df, loc, woods):
 
 
 def _job(name):
-    df, loc = sp.load_table(), sh.localities("dauphin")
+    df, loc = sp.load_species("sanderling"), sh.localities("dauphin")
     d, habitat = next((d, h) for n, d, h in versions(df, loc, inside_woods(loc)) if n == name)
     info, _ = an.run_site(d, "winter", B=B, habitat=habitat)
     print(name, f"{info.get('pct_per_year', float('nan')):+.1f}", flush=True)
@@ -50,7 +50,7 @@ def _job(name):
 
 
 def main() -> None:
-    df, loc = sp.load_table(), sh.localities("dauphin")
+    df, loc = sp.load_species("sanderling"), sh.localities("dauphin")
     woods = inside_woods(loc)
     w = df[df["season"] == "winter"]["locality_id"].value_counts()
     ins = loc[woods].assign(winter_checklists=lambda x: x["locality_id"].map(w).fillna(0).astype(int),

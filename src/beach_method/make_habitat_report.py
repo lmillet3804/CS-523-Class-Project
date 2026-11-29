@@ -16,7 +16,7 @@ import pandas as pd
 from matplotlib.backends.backend_pdf import PdfPages
 
 import _paths  # noqa: F401  (must come first: finds src/ and redirects outputs)
-import sanderling_pipeline as sp
+import trend_pipeline as sp
 import shoreline_habitat as sh
 from habitat_report_data import rule_masks
 
@@ -66,7 +66,7 @@ def main() -> None:
     drops = pd.read_csv(R / "report_habitat_drop_one_year.csv")
     pins = pd.read_csv(R / "report_habitat_pins.csv")
     loc = sh.localities("dauphin")
-    df = sp.load_table()
+    df = sp.load_species("sanderling")
     T = {(r.season, r.rule): r for r in tr.itertuples()}
     w = lambda rule: T[("winter", rule)]
 

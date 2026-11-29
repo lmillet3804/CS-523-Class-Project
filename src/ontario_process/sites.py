@@ -13,6 +13,8 @@ class Site:
     label: str
     lat: tuple          # (min, max)
     lon: tuple          # (min, max)
+    project: str = ""   # keep only checklists of this eBird project (e.g. the ISS)
+    complete_only: bool = True
 
 
 # Great Lakes beaches with many fall Sanderling checklists and clearly different volumes.
@@ -22,6 +24,12 @@ SITES = (
     Site("hamilton_beach", "Hamilton beach strip (Lake Ontario)", (43.24, 43.32), (-79.82, -79.74)),
     Site("rondeau", "Rondeau (Lake Erie)", (42.24, 42.33), (-81.95, -81.82)),
 )
+
+# Every International Shorebird Survey checklist in Ontario, for the regional reference in notebook 05 (C16).
+# The ISS counts every shorebird, so its checklists show true zeros for shorebirds even when eBird marks them
+# incomplete (most historic Ontario Shorebird Survey counts are); they are kept.
+ONTARIO_ISS = Site("ontario_iss", "Ontario ISS, all sites", (41.6, 57.0), (-95.2, -74.3),
+                   project="International Shorebird Survey", complete_only=False)
 
 # A locality counts as beach if its NAME matches. Never based on whether Sanderlings were seen there.
 BEACH_NAME = re.compile(r"beach|owen point|gull island|sandbar|lakewatch|van wagner", re.I)

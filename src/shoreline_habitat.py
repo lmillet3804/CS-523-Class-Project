@@ -24,7 +24,7 @@ import urllib.request
 import numpy as np
 import pandas as pd
 
-import sanderling_pipeline as sp
+import trend_pipeline as sp
 from ontario_process.sites import SITES, assign_zones
 
 OSM_DIR = sp.DATA_DIR / "osm"
@@ -103,7 +103,7 @@ def distance_to(lon, lat, features, areas: bool) -> np.ndarray:
 
 def localities(name: str) -> pd.DataFrame:
     """Location table (with the keyword labels) written by notebook 01 or 05."""
-    db = sp.SAND_DB if name == "dauphin" else sp.DATA_DIR / "northern" / f"{name}.duckdb"
+    db = sp.DB if name == "dauphin" else sp.DATA_DIR / "northern" / f"{name}.duckdb"
     loc = sp.load_table("locality_habitat", db)
     loc["shore_m"] = distance_to(loc["lon"], loc["lat"], shapes(name, "shore"), areas=False)
     loc["sand_m"] = distance_to(loc["lon"], loc["lat"], shapes(name, "sand"), areas=True)
