@@ -27,26 +27,36 @@ DuckDB file, `DATA_DIR` for the parquet output/input, `RESULTS_DIR`). Unset vari
 back to the defaults in the notebooks' config cells, so keep a different `.env` per machine.
 Run `dauphin_dataset.ipynb` first, then `analysis.ipynb`.
 
-## Sanderling trend pipeline (`src/`)
+## Species trend pipeline (`src/`)
 
-Winter relative-abundance trend for Sanderling (*Calidris alba*) on Dauphin Island, following the design doc. Run the notebooks in order; each reads what the previous one wrote.
+Winter relative-abundance trends on Dauphin Island for 14 species, following the design doc (built on Sanderling, *Calidris alba*, which stays the default). One shared engine (`src/trend_pipeline.py`) runs any species from a short profile in `src/species_profiles.py`. Running a new species means adding a profile, not new code. Why each species and setting was chosen: `src/species_decisions.md`.
 
-Run `python src/extract_cbc_circle.py <Audubon CBC data request zip>` first (or set `CBC_RAW_ZIP`). It checks the Dauphin Island Christmas Bird Count records (circle ALDI) and writes `data/cbc_dauphin_island.csv` and `data/cbc_dates.csv`.
+Run `python src/extract_cbc_circle.py <Audubon CBC data request zip>` first (or set `CBC_RAW_ZIP`). It checks the Dauphin Island Christmas Bird Count records (circle ALDI) and writes `data/cbc_dauphin_island_species.csv` (every candidate species) and `data/cbc_dates.csv`.
 
 | Notebook | Does | Writes |
 |---|---|---|
-| `01_build_sanderling_db.ipynb` | Filters and zero-fills the eBird data (complete, Stationary/Traveling, one copy per shared group, habitat zones, NOAA tide, observer skill) | `data/sanderling.duckdb` |
-| `02_trend_pipeline.ipynb` | Stratified subsampling, repeated B times, with a hurdle model on each draw; annual index and % per year | `results/sanderling/stage2_*.csv` |
-| `03_bias_adjustment_steps.ipynb` | Naive analysis first, then one bias correction at a time, plus a sensitivity table | `results/sanderling/stage3_*.csv` |
-| `04_validation.ipynb` | Compares against Audubon Coastal Bird Survey data, the Dauphin Island CBC and published trends | `results/sanderling/stage4_*.csv` |
-| `05_northern_comparison.ipynb` | Same pipeline on three Ontario beaches (code in `src/ontario_process/`) and a sample-size experiment. Needs `ON_SRC_DB`, `ON_SED_FILE` | `data/northern/`, `results/sanderling/stage5_*.csv` |
+| `01_build_database.ipynb` | Filters the eBird data once for every candidate species (complete, Stationary/Traveling, one copy per shared group, habitat zones, NOAA tide, observer skill): a `checklists` table and a long `detections` table | `data/dauphin_island.duckdb` |
+| `species_readiness.ipynb` | Checklists, detections and usable years per species, season and habitat, flagged against the sample-size limits | `results/summary/readiness_*.csv` |
+| `02_trend_pipeline.ipynb` | Stratified subsampling, repeated B times, with a hurdle model on each draw; annual index and % per year | `results/<species>/stage2_*.csv` |
+| `03_bias_adjustment_steps.ipynb` | Naive analysis first, then one bias correction at a time (with paired intervals on each change), a drop-one/add-one covariate table and a sensitivity table | `results/<species>/stage3_*.csv` |
+| `04_validation.ipynb` | Compares against the structured surveys (ACBS, ISS), the Dauphin Island CBC, the CBC Trend Viewer and published trends | `results/<species>/stage4_*.csv` |
+| `05_northern_comparison.ipynb` | Same pipeline at three Ontario sites (code in `src/ontario_process/`), a pooled Ontario ISS reference for shorebirds, and a sample-size experiment. Only species with `northern_sites`. Needs `ON_SRC_DB`, `ON_SED_FILE` to build the sites | `data/northern/`, `results/<species>/stage5_*.csv` |
+| `species_summary.ipynb` | Cross-species table, forest plot, and how many results to expect by chance | `results/summary/species_trends.csv`, `species_forest_plot.png` |
 | `beach_method/` | Not part of the pipeline: documents how the beach definition was chosen (keyword main, 200 m shoreline as the second method). See `src/beach_method/README.md` | `results/sanderling/beach_method/` |
 
-Shared code is in `src/sanderling_pipeline.py`. Needs `EBD_SRC_DB` and `EBD_SED_FILE` in `.env` (see `.env.example`). Close anything else holding the source `.duckdb` before running notebook 1.
+Notebooks 02-05 read the species from `SPECIES` (default `sanderling`). To run them for one or every species:
 
-After notebook 1, check `data/locality_habitat_review.csv`. Habitat classes come from locality names; fix any that look wrong and save the copy as `data/locality_habitat_overrides.csv`, then re-run notebook 1.
+```bash
+python src/run_species.py dunlin                 # executed copies go to results/dunlin/notebooks/
+python src/run_species.py --all --jobs 4         # every approved profile
+python src/run_species.py sanderling --in-place  # refresh the notebooks in src/ (they show Sanderling)
+```
 
-Notebook 4 uses the circle counts above, the Audubon CBC Trend Viewer download (`CBC_TRENDS_ZIP`) and, optionally, `src/reference/published_trends.csv`. Missing sources are skipped.
+`TREND_B`, `TREND_B_STEP`, `TREND_B_SENS`, `TREND_B_REF` and `TREND_REPS` lower the draw counts for a quick test. Notebook 01 needs `EBD_SRC_DB` and `EBD_SED_FILE` in `.env` (see `.env.example`); close anything else holding the source `.duckdb` before running it. `sanderling_pipeline.py` is the old name of the engine and still imports.
+
+After notebook 01, check `data/locality_habitat_review.csv`. Habitat classes come from locality names; fix any that look wrong in `data/locality_habitat_overrides.csv` (columns `locality_id, habitat_class, zone`), then re-run notebook 01.
+
+Notebook 04 uses the circle counts above, the Audubon CBC Trend Viewer download (`CBC_TRENDS_ZIP`) and `src/reference/published_trends.csv` (cited trends from Smith et al. 2023, NatureCounts and the Breeding Bird Survey). Missing sources are skipped.
 
 ### Study area polygons
 
