@@ -1,0 +1,4 @@
+source,region,season,period,pct_per_year,ci_lo,ci_hi,notes
+"Smith et al. 2023, Ornithological Applications 125(2):duad003","North America (continental shorebird analysis)","migration","",,,,"Look up the Sanderling estimate in the paper (28 species, 1980-2019)"
+"eBird Status & Trends","27 km cell around Dauphin Island","annual","2012-2022",,,,"Confirm Sanderling has a trend product; same raw data, so it checks the method not the truth"
+"International Shorebird Survey (Howe et al. 1989)","North America","fall migration","",,,,"Historic ISS Sanderling trend; fill period and estimate from the paper"
