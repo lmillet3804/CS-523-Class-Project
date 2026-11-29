@@ -1,0 +1,9 @@
+source,naive_N1_abs_diff,pipeline_abs_diff,pipeline_closer,direction_agrees,intervals_overlap
+"ACBS (standardised surveys, same data source)",0.7596860298035628,3.0521598526752927,False,False,True
+"CBC Trend Viewer, Alabama stratum (2013-2023)",4.934929085916219,5.453347325884548,False,True,True
+"CBC Trend Viewer, BCR 27 (2013-2023)",5.5548308954430805,6.073249135411409,False,False,True
+Dauphin Island CBC,4.871993272356401,3.0251851211690797,True,True,True
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Alabama, breeding (June), 1966-2022)",3.4574628635658544,0.7440537542897898,True,True,True
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Alabama, breeding (June), 1993-2022)",0.9225371364341457,3.63594624571021,False,False,True
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Southeastern Coastal Plain (BCR 27), breeding (June), 1966-2022)",3.237462863565854,0.5240537542897896,True,True,True
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Southeastern Coastal Plain (BCR 27), breeding (June), 1993-2022)",0.9725371364341457,3.6859462457102103,False,False,True

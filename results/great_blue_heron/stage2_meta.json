@@ -1,0 +1,70 @@
+{
+  "species": "great_blue_heron",
+  "ran_at": "2026-11-29T01:11:12",
+  "B": 200,
+  "seed": 1,
+  "min_checklists": 30,
+  "years_used": [
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "n_checklists": 3291,
+  "trend": {
+    "pct_per_year": 0.0908581069871287,
+    "pct_median": -0.28006197692040513,
+    "ci_lo": -2.0076980254924393,
+    "ci_hi": 2.1368619999691965,
+    "share_negative": 0.58,
+    "n_draws": 200,
+    "point_is_median": false
+  },
+  "spec": {
+    "name": "full",
+    "terms": [
+      "effort",
+      "season",
+      "habitat",
+      "detect",
+      "skill"
+    ],
+    "k": 2,
+    "strata": [
+      "zone",
+      "week",
+      "season_year",
+      "dur_bin"
+    ],
+    "observer_boot": true,
+    "std_zone": "central_beach"
+  },
+  "filters": {
+    "season": "winter",
+    "habitat": null,
+    "max_duration": 300,
+    "max_distance": 5,
+    "max_observers": 10,
+    "protocols": [
+      "P21",
+      "P22"
+    ],
+    "exclude_structured": false,
+    "exclude_cbc_day": true,
+    "media_only": false,
+    "exclude_season_years": [],
+    "min_year": null,
+    "max_year": null
+  }
+}

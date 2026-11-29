@@ -1,0 +1,70 @@
+{
+  "species": "european_starling",
+  "ran_at": "2026-11-29T01:26:52",
+  "B": 200,
+  "seed": 1,
+  "min_checklists": 30,
+  "years_used": [
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "n_checklists": 3291,
+  "trend": {
+    "pct_per_year": -4.088662560927518,
+    "pct_median": -3.6481973299079815,
+    "ci_lo": -8.168900907557898,
+    "ci_hi": 4.903927573426108,
+    "share_negative": 0.78,
+    "n_draws": 200,
+    "point_is_median": false
+  },
+  "spec": {
+    "name": "full",
+    "terms": [
+      "effort",
+      "season",
+      "habitat",
+      "detect",
+      "skill"
+    ],
+    "k": 2,
+    "strata": [
+      "zone",
+      "week",
+      "season_year",
+      "dur_bin"
+    ],
+    "observer_boot": true,
+    "std_zone": "central_beach"
+  },
+  "filters": {
+    "season": "winter",
+    "habitat": null,
+    "max_duration": 300,
+    "max_distance": 5,
+    "max_observers": 10,
+    "protocols": [
+      "P21",
+      "P22"
+    ],
+    "exclude_structured": false,
+    "exclude_cbc_day": true,
+    "media_only": false,
+    "exclude_season_years": [],
+    "min_year": null,
+    "max_year": null
+  }
+}

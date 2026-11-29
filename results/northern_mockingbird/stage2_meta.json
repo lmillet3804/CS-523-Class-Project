@@ -1,0 +1,71 @@
+{
+  "species": "northern_mockingbird",
+  "ran_at": "2026-11-29T01:47:56",
+  "B": 200,
+  "seed": 1,
+  "min_checklists": 30,
+  "years_used": [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "n_checklists": 1795,
+  "trend": {
+    "pct_per_year": -2.282124546819142,
+    "pct_median": -2.446284371003003,
+    "ci_lo": -4.174216389989507,
+    "ci_hi": 0.80057473337062,
+    "share_negative": 0.95,
+    "n_draws": 200,
+    "point_is_median": false
+  },
+  "spec": {
+    "name": "full",
+    "terms": [
+      "effort",
+      "season",
+      "habitat",
+      "detect",
+      "skill"
+    ],
+    "k": 2,
+    "strata": [
+      "zone",
+      "week",
+      "season_year",
+      "dur_bin"
+    ],
+    "observer_boot": true,
+    "std_zone": "woodland_central"
+  },
+  "filters": {
+    "season": "winter",
+    "habitat": [
+      "woodland",
+      "town"
+    ],
+    "max_duration": 300,
+    "max_distance": 5,
+    "max_observers": 10,
+    "protocols": [
+      "P21",
+      "P22"
+    ],
+    "exclude_structured": false,
+    "exclude_cbc_day": true,
+    "media_only": false,
+    "exclude_season_years": [],
+    "min_year": null,
+    "max_year": null
+  }
+}

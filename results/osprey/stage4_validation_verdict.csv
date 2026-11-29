@@ -1,0 +1,17 @@
+source,naive_N1_abs_diff,pipeline_abs_diff,pipeline_closer,direction_agrees,intervals_overlap
+"CBC Trend Viewer, Alabama stratum (2013-2023)",2.8775771981502984,5.165095868921782,False,True,True
+"CBC Trend Viewer, BCR 27 (2013-2023)",5.228951434694949,7.516470105466432,False,True,False
+Dauphin Island CBC,6.106322986088188,2.468966608928989,True,True,True
+"NatureCounts State of Canada's Birds (Canada, breeding, 1970-2022)",10.716623144690882,8.100710583397408,True,True,False
+"NatureCounts State of Canada's Birds (Canada, breeding, 2012-2022)",12.736623144690883,10.120710583397408,True,True,False
+"NatureCounts State of Canada's Birds (Eagle Crossing, SW Quebec, Canada, spring, 1980-2018)",14.745429144690883,12.129516583397407,True,False,False
+"NatureCounts State of Canada's Birds (Holiday Beach Hawk Watch, fall, 1979-2019)",13.156573144690883,10.540660583397408,True,True,False
+"NatureCounts State of Canada's Birds (Montreal West Island Hawkwatch, fall, 1990-2019)",16.79259414469088,14.176681583397407,True,False,False
+"NatureCounts State of Canada's Birds (Niagara Peninsula Hawkwatch - Beamer Conservation Area, spring, 1975-2019)",10.929969144690883,8.314056583397408,True,True,False
+"NatureCounts State of Canada's Birds (Observatoire d'oiseaux de Tadoussac 1, fall, 1994-2019)",17.847883144690883,15.231970583397407,True,False,False
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Alabama, breeding (June), 1966-2022)",8.746623144690883,6.130710583397407,True,True,True
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Alabama, breeding (June), 1993-2022)",7.536623144690883,4.920710583397407,True,True,True
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Ontario, breeding (June), 1966-2022)",10.196623144690882,7.580710583397407,True,True,False
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Ontario, breeding (June), 1993-2022)",9.576623144690883,6.9607105833974074,True,True,True
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Southeastern Coastal Plain (BCR 27), breeding (June), 1966-2022)",11.056623144690882,8.440710583397408,True,True,False
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Southeastern Coastal Plain (BCR 27), breeding (June), 1993-2022)",10.876623144690882,8.260710583397408,True,True,False

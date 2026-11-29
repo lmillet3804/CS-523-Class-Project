@@ -1,0 +1,42 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dauphin Island filter box (notebook 1)",
+    "stroke": "#e0007a",
+    "stroke-width": 3,
+    "fill": "#e0007a",
+    "fill-opacity": 0.05
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -88.36,
+       30.2
+      ],
+      [
+       -88.05,
+       30.2
+      ],
+      [
+       -88.05,
+       30.29
+      ],
+      [
+       -88.36,
+       30.29
+      ],
+      [
+       -88.36,
+       30.2
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}
