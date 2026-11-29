@@ -1,0 +1,504 @@
+{
+  "verified_on": "2026-11-29",
+  "scope": "Local Dask distributed species scheduling, notebooks 02-04",
+  "environment": {
+    "python": "3.14.7",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "logical_cpus": 16,
+    "physical_cpus": 8,
+    "installed_ram_gib": 15.41,
+    "packages": {
+      "dask": "2026.8.0",
+      "distributed": "2026.8.0",
+      "nbclient": "0.11.0",
+      "nbformat": "5.11.1",
+      "ipykernel": "7.3.0",
+      "duckdb": "2.0.0",
+      "pandas": "3.1.1",
+      "numpy": "2.5.4",
+      "statsmodels": "0.15.0"
+    }
+  },
+  "source_sha256": {
+    "src\\run_species.py": "c2ea9e433ae2d882caafe48f09224fe066e1070f2e862ad534aaee55996441e2",
+    "src\\01_build_database.ipynb": "8f17891e830d340689295a00e33a19287364d5ed89c558e4b8ddedff7f11fdca",
+    "requirements.txt": "592560aad50938ab8612fa94381f4ca566f147634ae3e203dc66e029788e47f0"
+  },
+  "database_build": {
+    "source_sightings": 9444141,
+    "sampling_events": 708063,
+    "independent_checklists": 31488,
+    "tide_readings": 208164,
+    "checklists_with_tide": 31485
+  },
+  "automated_tests": {
+    "command": "python -m unittest discover -s tests -v",
+    "tests": 3,
+    "result": "passed",
+    "coverage": [
+      "CLI subprocess entry point",
+      "Shared map preparation before scheduling",
+      "Species isolation and worker reuse",
+      "Exact deterministic serial/parallel fixture outputs",
+      "Dependency order and duplicate species",
+      "Failure isolation, exit status and saved error notebook",
+      "Kernel cleanup"
+    ]
+  },
+  "real_data_smoke": {
+    "species": 14,
+    "completed_notebooks": 42,
+    "draw_settings": {
+      "TREND_B": 10,
+      "TREND_B_STEP": 3,
+      "TREND_B_SENS": 3,
+      "TREND_B_REF": 5
+    },
+    "workers": 4,
+    "status": "All saved notebooks executed completely without error outputs after shared-map download failures were resolved.",
+    "attempts": [
+      {
+        "log": "smoke\\run.json",
+        "records": 37,
+        "failures": 5
+      },
+      {
+        "log": "smoke\\beach-retry.json",
+        "records": 10,
+        "failures": 0
+      }
+    ]
+  },
+  "benchmark": {
+    "species": [
+      "sanderling",
+      "dunlin"
+    ],
+    "draws_per_species": 200,
+    "serial_seconds": 113.86376999993809,
+    "parallel_seconds": 60.932532500009984,
+    "speedup": 1.8686859929860855,
+    "comparisons": [
+      {
+        "species": "sanderling",
+        "file": "stage2_annual_index.csv",
+        "exact_match": true
+      },
+      {
+        "species": "sanderling",
+        "file": "stage2_index_draws.csv",
+        "exact_match": true
+      },
+      {
+        "species": "sanderling",
+        "file": "stage2_trend_draws.csv",
+        "exact_match": true
+      },
+      {
+        "species": "sanderling",
+        "file": "stage2_trend_summary.csv",
+        "exact_match": true
+      },
+      {
+        "species": "sanderling",
+        "file": "stage2_year_counts.csv",
+        "exact_match": true
+      },
+      {
+        "species": "dunlin",
+        "file": "stage2_annual_index.csv",
+        "exact_match": true
+      },
+      {
+        "species": "dunlin",
+        "file": "stage2_index_draws.csv",
+        "exact_match": true
+      },
+      {
+        "species": "dunlin",
+        "file": "stage2_trend_draws.csv",
+        "exact_match": true
+      },
+      {
+        "species": "dunlin",
+        "file": "stage2_trend_summary.csv",
+        "exact_match": true
+      },
+      {
+        "species": "dunlin",
+        "file": "stage2_year_counts.csv",
+        "exact_match": true
+      }
+    ]
+  },
+  "benchmark_method": "Same two species, data and seeds; notebook 02; 200 bootstrap draws each; one run at each worker count, executed sequentially. Times include cluster startup and shutdown. No other verification jobs ran during the benchmark.",
+  "limitations": [
+    "The full-scale run validates local execution and recorded numeric checks; it is not an independent scientific validation of every modeling choice.",
+    "Ontario notebook 05 not run: Ontario inputs are not configured.",
+    "CBC reference files/dates are not configured; local results therefore differ from the committed reference run.",
+    "Two-species timing is a single local measurement and does not establish scaling for all species or a multi-machine cluster.",
+    "Peak memory was not measured.",
+    "The full 14-species run has no serial timing baseline; the 1.87x speedup applies only to the separately measured two-species notebook-02 comparison."
+  ],
+  "local_artifacts": "results/dask_verification/ and results/local_run/ (git-ignored executed notebooks, CSVs and detailed logs)",
+  "full_scale_run": {
+    "status": "passed",
+    "run_id": "20261129T205321Z-50119770",
+    "started_at": "2026-11-29T20:53:21.199685+00:00",
+    "command": "python src/run_species.py --all --notebooks 02 03 04 --jobs 4 --results-dir results/local_run",
+    "elapsed_seconds": 1790.2475500999717,
+    "elapsed_minutes": 29.837459168332863,
+    "workers": 4,
+    "distinct_worker_processes": 4,
+    "species": 14,
+    "completed_notebooks": 42,
+    "failed_notebooks": 0,
+    "skipped_notebooks": 0,
+    "draw_settings": {
+      "TREND_B": 200,
+      "TREND_B_STEP": 60,
+      "TREND_B_SENS": 40,
+      "TREND_B_REF": 200
+    },
+    "draw_settings_basis": "No environment overrides in the final log; defaults in the executed notebooks. Stage2 metadata and stage3 CSVs were checked for valid draw counts.",
+    "source_log": "results/local_run/dask_runs/20261129T205321Z-50119770.json",
+    "source_log_sha256": "d4ee968dc2be4ca4f56365f2ce222d28961f9f37dc3e5043ea881495a71d248e",
+    "source_hashes_match_recorded_verification": true,
+    "output_checks": {
+      "fully_executed_notebooks_without_error_outputs": 42,
+      "species_with_200_valid_main_trend_draws": 14,
+      "finite_main_trends_and_positive_finite_annual_indices": true,
+      "finite_stage3_point_estimates": true,
+      "earlier_two_species_benchmark_csvs_matched_exactly": 10
+    },
+    "unsuccessful_resamples": [
+      {
+        "species": "double_crested_cormorant",
+        "table": "stage3_step_summary.csv",
+        "case": "M5",
+        "requested_draws": 60,
+        "valid_draws": 59,
+        "unsuccessful_draws": 1
+      },
+      {
+        "species": "double_crested_cormorant",
+        "table": "stage3_sensitivity.csv",
+        "case": "cap k = 1",
+        "requested_draws": 40,
+        "valid_draws": 39,
+        "unsuccessful_draws": 1
+      }
+    ],
+    "resample_note": "The cormorant M5 step retained 59/60 draws and one sensitivity variant retained 39/40. The pipeline handled these fit failures without aborting. All main species trends retained 200/200 draws.",
+    "per_species": [
+      {
+        "species": "sanderling",
+        "elapsed_seconds": 468.0101990000112,
+        "main_trend_valid_draws": 200,
+        "notebooks": [
+          {
+            "notebook": "02",
+            "elapsed_seconds": 67.0637741999235,
+            "status": "ok"
+          },
+          {
+            "notebook": "03",
+            "elapsed_seconds": 392.7035255000228,
+            "status": "ok"
+          },
+          {
+            "notebook": "04",
+            "elapsed_seconds": 8.242316200048663,
+            "status": "ok"
+          }
+        ]
+      },
+      {
+        "species": "dunlin",
+        "elapsed_seconds": 470.40363570000045,
+        "main_trend_valid_draws": 200,
+        "notebooks": [
+          {
+            "notebook": "02",
+            "elapsed_seconds": 66.21671659999993,
+            "status": "ok"
+          },
+          {
+            "notebook": "03",
+            "elapsed_seconds": 395.9947203999618,
+            "status": "ok"
+          },
+          {
+            "notebook": "04",
+            "elapsed_seconds": 8.19166349992156,
+            "status": "ok"
+          }
+        ]
+      },
+      {
+        "species": "laughing_gull",
+        "elapsed_seconds": 459.08405379997566,
+        "main_trend_valid_draws": 200,
+        "notebooks": [
+          {
+            "notebook": "02",
+            "elapsed_seconds": 69.64363959990442,
+            "status": "ok"
+          },
+          {
+            "notebook": "03",
+            "elapsed_seconds": 382.4297752000857,
+            "status": "ok"
+          },
+          {
+            "notebook": "04",
+            "elapsed_seconds": 7.010087600094266,
+            "status": "ok"
+          }
+        ]
+      },
+      {
+        "species": "brown_pelican",
+        "elapsed_seconds": 450.4468169999309,
+        "main_trend_valid_draws": 200,
+        "notebooks": [
+          {
+            "notebook": "02",
+            "elapsed_seconds": 65.84751049999613,
+            "status": "ok"
+          },
+          {
+            "notebook": "03",
+            "elapsed_seconds": 377.1194108000491,
+            "status": "ok"
+          },
+          {
+            "notebook": "04",
+            "elapsed_seconds": 7.4793423999799415,
+            "status": "ok"
+          }
+        ]
+      },
+      {
+        "species": "royal_tern",
+        "elapsed_seconds": 464.96274670003913,
+        "main_trend_valid_draws": 200,
+        "notebooks": [
+          {
+            "notebook": "02",
+            "elapsed_seconds": 65.2285621999763,
+            "status": "ok"
+          },
+          {
+            "notebook": "03",
+            "elapsed_seconds": 392.35143070004415,
+            "status": "ok"
+          },
+          {
+            "notebook": "04",
+            "elapsed_seconds": 7.382235100027174,
+            "status": "ok"
+          }
+        ]
+      },
+      {
+        "species": "double_crested_cormorant",
+        "elapsed_seconds": 598.8461910000769,
+        "main_trend_valid_draws": 200,
+        "notebooks": [
+          {
+            "notebook": "02",
+            "elapsed_seconds": 95.11480380001012,
+            "status": "ok"
+          },
+          {
+            "notebook": "03",
+            "elapsed_seconds": 496.7164874000009,
+            "status": "ok"
+          },
+          {
+            "notebook": "04",
+            "elapsed_seconds": 7.014455700060353,
+            "status": "ok"
+          }
+        ]
+      },
+      {
+        "species": "great_blue_heron",
+        "elapsed_seconds": 466.9974755999865,
+        "main_trend_valid_draws": 200,
+        "notebooks": [
+          {
+            "notebook": "02",
+            "elapsed_seconds": 75.37491809995845,
+            "status": "ok"
+          },
+          {
+            "notebook": "03",
+            "elapsed_seconds": 386.8295618999982,
+            "status": "ok"
+          },
+          {
+            "notebook": "04",
+            "elapsed_seconds": 4.792503700009547,
+            "status": "ok"
+          }
+        ]
+      },
+      {
+        "species": "osprey",
+        "elapsed_seconds": 455.2044051999692,
+        "main_trend_valid_draws": 200,
+        "notebooks": [
+          {
+            "notebook": "02",
+            "elapsed_seconds": 72.87845570000354,
+            "status": "ok"
+          },
+          {
+            "notebook": "03",
+            "elapsed_seconds": 376.519507399993,
+            "status": "ok"
+          },
+          {
+            "notebook": "04",
+            "elapsed_seconds": 5.805878799990751,
+            "status": "ok"
+          }
+        ]
+      },
+      {
+        "species": "red_winged_blackbird",
+        "elapsed_seconds": 442.36565409996547,
+        "main_trend_valid_draws": 200,
+        "notebooks": [
+          {
+            "notebook": "02",
+            "elapsed_seconds": 73.72690879995935,
+            "status": "ok"
+          },
+          {
+            "notebook": "03",
+            "elapsed_seconds": 363.99511050002184,
+            "status": "ok"
+          },
+          {
+            "notebook": "04",
+            "elapsed_seconds": 4.64319750003051,
+            "status": "ok"
+          }
+        ]
+      },
+      {
+        "species": "european_starling",
+        "elapsed_seconds": 445.4458423999604,
+        "main_trend_valid_draws": 200,
+        "notebooks": [
+          {
+            "notebook": "02",
+            "elapsed_seconds": 73.8601389999967,
+            "status": "ok"
+          },
+          {
+            "notebook": "03",
+            "elapsed_seconds": 367.4669474000111,
+            "status": "ok"
+          },
+          {
+            "notebook": "04",
+            "elapsed_seconds": 4.11830169998575,
+            "status": "ok"
+          }
+        ]
+      },
+      {
+        "species": "northern_mockingbird",
+        "elapsed_seconds": 392.50060889997985,
+        "main_trend_valid_draws": 200,
+        "notebooks": [
+          {
+            "notebook": "02",
+            "elapsed_seconds": 62.61153410002589,
+            "status": "ok"
+          },
+          {
+            "notebook": "03",
+            "elapsed_seconds": 325.02032879996113,
+            "status": "ok"
+          },
+          {
+            "notebook": "04",
+            "elapsed_seconds": 4.868209200096317,
+            "status": "ok"
+          }
+        ]
+      },
+      {
+        "species": "northern_cardinal",
+        "elapsed_seconds": 389.8942352000158,
+        "main_trend_valid_draws": 200,
+        "notebooks": [
+          {
+            "notebook": "02",
+            "elapsed_seconds": 62.09963939990848,
+            "status": "ok"
+          },
+          {
+            "notebook": "03",
+            "elapsed_seconds": 323.2203016000567,
+            "status": "ok"
+          },
+          {
+            "notebook": "04",
+            "elapsed_seconds": 4.573900600080378,
+            "status": "ok"
+          }
+        ]
+      },
+      {
+        "species": "blue_jay",
+        "elapsed_seconds": 452.19245470000897,
+        "main_trend_valid_draws": 200,
+        "notebooks": [
+          {
+            "notebook": "02",
+            "elapsed_seconds": 60.38089000002947,
+            "status": "ok"
+          },
+          {
+            "notebook": "03",
+            "elapsed_seconds": 381.9124079999747,
+            "status": "ok"
+          },
+          {
+            "notebook": "04",
+            "elapsed_seconds": 9.898301899898797,
+            "status": "ok"
+          }
+        ]
+      },
+      {
+        "species": "mourning_dove",
+        "elapsed_seconds": 459.8513543000445,
+        "main_trend_valid_draws": 200,
+        "notebooks": [
+          {
+            "notebook": "02",
+            "elapsed_seconds": 61.07581469998695,
+            "status": "ok"
+          },
+          {
+            "notebook": "03",
+            "elapsed_seconds": 389.798234899994,
+            "status": "ok"
+          },
+          {
+            "notebook": "04",
+            "elapsed_seconds": 8.976473399903625,
+            "status": "ok"
+          }
+        ]
+      }
+    ]
+  }
+}

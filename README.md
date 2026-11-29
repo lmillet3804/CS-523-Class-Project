@@ -52,6 +52,72 @@ python src/run_species.py --all --jobs 4         # every approved profile
 python src/run_species.py sanderling --in-place  # refresh the notebooks in src/ (they show Sanderling)
 ```
 
+The runner uses a local Dask distributed cluster: `--jobs` sets the number of worker
+processes, with one thread per worker. One task runs notebooks 02-05 in order for a
+species; different species run concurrently. Each notebook uses the Python environment
+that launched the runner. Duplicate species are run once, and notebooks are always run
+in dependency order. A failing notebook stops that species; other species continue.
+The runner exits with status 1 if a notebook or Dask task fails.
+Shared shoreline maps are cached before workers start, so species do not download
+the same files concurrently. The first beach-sensitivity run needs internet access.
+
+The newer species pipeline needs `data/dauphin_island.duckdb`, built by notebook 01
+using both `EBD_SRC_DB` and the eBird sampling-event file (`EBD_SED_FILE`). The older
+`dauphin.duckdb` and `data/zerofilled.parquet` do not replace that database. Once built,
+notebooks 02-04 need only the species database and any optional validation references.
+Notebook 05 additionally needs the Ontario inputs or previously built northern databases.
+
+For an isolated run (including its CSVs and executed notebooks), use:
+
+```bash
+python src/run_species.py sanderling dunlin --notebooks 02 03 04 --jobs 2 --results-dir results/dask-check
+```
+
+JSON run logs go to `<results-dir>/dask_runs/` by default (`--run-log` overrides the
+filename). They record total wall time including cluster startup/shutdown, worker
+addresses, worker process IDs, species and notebook timings, Python executable, explicit
+draw-count overrides, and failures. The scheduler dashboard is disabled, so Bokeh is
+not required. All workers run on the local computer; this does not require cloud access.
+
+To measure scaling, run the same species and draw settings with `--jobs 1`, `2`, and
+`4`, using separate result directories. Compare `elapsed_seconds` in the logs and the
+numeric CSV results; speedup is the one-worker time divided by each parallel time.
+Keep the input data, package versions and random seeds fixed. Memory measurements
+must include notebook kernel subprocesses; worker memory alone omits those fits.
+The computational reason for Dask here is parallel independent model-fitting workloads,
+not the size of the filtered per-species tables. No change is made to the statistical
+model, bootstrap seeds or raw-data preprocessing.
+
+Run `python -m unittest discover -s tests -v` to check Dask scheduling with actual
+worker processes and notebook kernels. These tests use small controlled notebooks
+to verify concurrent species isolation, deterministic serial/parallel results,
+dependency order, failure handling, logs and kernel cleanup. They do not require
+private eBird inputs and do not validate the scientific results of a full data run.
+
+Local verification on 29 November 2026 is recorded in
+`benchmarks/dask_species_verification.json`. After the initial reduced-draw checks,
+the full-scale run completed all 42 notebooks (02-04 for all 14 species) successfully
+on four Dask worker processes in **1,790.25 s (29 min 50 s)**. It used the default
+draw counts: 200 for main trends, 60 per bias-adjustment step, 40 per sensitivity or
+covariate comparison, and 200 for applicable survey-reference estimates. All saved
+notebooks were fully executed with no error outputs, and all 14 main trends retained
+200 valid bootstrap draws. The cormorant M5 step retained 59/60 draws and its `cap k = 1`
+sensitivity retained 39/40; these unsuccessful resamples are recorded in the report.
+
+A separate notebook-02 comparison for Sanderling and Dunlin used 200 bootstrap draws
+each: one Dask worker took 113.86 s, two took 60.93 s (1.87x), with exact agreement
+across all 10 numerical CSV outputs. The corresponding full-scale-run CSVs also match
+exactly. The full 14-species run has no serial timing baseline; the 1.87x speedup
+applies only to that two-species comparison. CBC inputs and Ontario notebook 05 were
+not verified locally. Detailed generated outputs remain in the ignored
+`results/dask_verification/` and `results/local_run/` directories.
+
+Reproduce the full-scale run with the project Python environment:
+
+```bash
+python src/run_species.py --all --notebooks 02 03 04 --jobs 4 --results-dir results/local_run
+```
+
 `TREND_B`, `TREND_B_STEP`, `TREND_B_SENS`, `TREND_B_REF` and `TREND_REPS` lower the draw counts for a quick test. Notebook 01 needs `EBD_SRC_DB` and `EBD_SED_FILE` in `.env` (see `.env.example`); close anything else holding the source `.duckdb` before running it. `sanderling_pipeline.py` is the old name of the engine and still imports.
 
 After notebook 01, check `data/locality_habitat_review.csv`. Habitat classes come from locality names; fix any that look wrong in `data/locality_habitat_overrides.csv` (columns `locality_id, habitat_class, zone`), then re-run notebook 01.
