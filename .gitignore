@@ -12,6 +12,18 @@ local-data/
 *.duckdb.wal
 
 # Generated analysis outputs and local supplemental inputs
-/results/
+/results/**
+# Share aggregate results only (trend tables, yearly indices, figures); never checklist- or locality-level files
+!/results/**/
+!/results/rq*
+!/results/summary/**
+!/results/*/stage*.csv
+!/results/*/stage*.json
+/results/*/stage2_index_draws.csv
+/results/*/notebooks/
+/results/sanderling/beach_method/
 /external_trends.csv
 /weather.csv
+
+# Office lock files
+.~lock.*#

@@ -1,0 +1,161 @@
+source,version,pipeline_pct,reference_pct,same_direction,diff_pct_points,intervals_overlap,detrended_corr,years_overlap,abs_diff
+"CBC Trend Viewer, Alabama stratum (2013-2023)",pipeline,10.026552408504521,4.86145653958274,True,5.165095868921782,True,0.7745901859492408,11,5.165095868921782
+"CBC Trend Viewer, Alabama stratum (2013-2023)",N0,27.54464427639414,4.86145653958274,True,22.6831877368114,False,0.561927840681367,11,22.6831877368114
+"CBC Trend Viewer, Alabama stratum (2013-2023)",N1,7.739033737733038,4.86145653958274,True,2.8775771981502984,True,0.7786792852633788,11,2.8775771981502984
+"CBC Trend Viewer, Alabama stratum (2013-2023)",N2,7.8887229270692885,4.86145653958274,True,3.0272663874865486,True,0.5560616142238948,11,3.0272663874865486
+"CBC Trend Viewer, Alabama stratum (2013-2023)",M1,7.940437559118542,4.86145653958274,True,3.078981019535802,True,0.6058003155067624,11,3.078981019535802
+"CBC Trend Viewer, Alabama stratum (2013-2023)",M2,9.668375587978401,4.86145653958274,True,4.806919048395661,True,0.7840319643711624,11,4.806919048395661
+"CBC Trend Viewer, Alabama stratum (2013-2023)",M3,10.785246759261016,4.86145653958274,True,5.923790219678276,True,0.8312165335691615,11,5.923790219678276
+"CBC Trend Viewer, Alabama stratum (2013-2023)",M4,10.66158560394636,4.86145653958274,True,5.80012906436362,True,0.8319402233375066,11,5.80012906436362
+"CBC Trend Viewer, Alabama stratum (2013-2023)",M5,10.381106719424684,4.86145653958274,True,5.519650179841944,True,0.8175492086087621,11,5.519650179841944
+"CBC Trend Viewer, Alabama stratum (2013-2023)",M6,10.026552408504521,4.86145653958274,True,5.165095868921782,True,0.7745901859492408,11,5.165095868921782
+"CBC Trend Viewer, BCR 27 (2013-2023)",pipeline,10.026552408504521,2.51008230303809,True,7.516470105466432,False,0.6878532195421148,11,7.516470105466432
+"CBC Trend Viewer, BCR 27 (2013-2023)",N0,27.54464427639414,2.51008230303809,True,25.034561973356052,False,0.4216373130717328,11,25.034561973356052
+"CBC Trend Viewer, BCR 27 (2013-2023)",N1,7.739033737733038,2.51008230303809,True,5.228951434694949,True,0.7319406524222277,11,5.228951434694949
+"CBC Trend Viewer, BCR 27 (2013-2023)",N2,7.8887229270692885,2.51008230303809,True,5.378640624031199,False,0.4401610878402016,11,5.378640624031199
+"CBC Trend Viewer, BCR 27 (2013-2023)",M1,7.940437559118542,2.51008230303809,True,5.4303552560804516,False,0.4757592987908055,11,5.4303552560804516
+"CBC Trend Viewer, BCR 27 (2013-2023)",M2,9.668375587978401,2.51008230303809,True,7.158293284940312,False,0.6907067093892773,11,7.158293284940312
+"CBC Trend Viewer, BCR 27 (2013-2023)",M3,10.785246759261016,2.51008230303809,True,8.275164456222926,False,0.7891528877183916,11,8.275164456222926
+"CBC Trend Viewer, BCR 27 (2013-2023)",M4,10.66158560394636,2.51008230303809,True,8.15150330090827,False,0.793318347805,11,8.15150330090827
+"CBC Trend Viewer, BCR 27 (2013-2023)",M5,10.381106719424684,2.51008230303809,True,7.871024416386595,False,0.7631908807045953,11,7.871024416386595
+"CBC Trend Viewer, BCR 27 (2013-2023)",M6,10.026552408504521,2.51008230303809,True,7.516470105466432,False,0.6878532195421148,11,7.516470105466432
+Dauphin Island CBC,pipeline,11.702527359803392,14.171493968732381,True,-2.468966608928989,True,0.6145127870824152,13,2.468966608928989
+Dauphin Island CBC,N0,27.134878140150377,14.171493968732381,True,12.963384171417996,True,0.36051033710717234,13,12.963384171417996
+Dauphin Island CBC,N1,8.065170982644194,14.171493968732381,True,-6.106322986088188,True,0.7530956724233521,13,6.106322986088188
+Dauphin Island CBC,N2,10.85884348356956,14.171493968732381,True,-3.3126504851628216,True,0.4256007654404742,13,3.3126504851628216
+Dauphin Island CBC,M1,10.33476031037676,14.171493968732381,True,-3.8367336583556213,True,0.44681866919760904,13,3.8367336583556213
+Dauphin Island CBC,M2,11.458230730462835,14.171493968732381,True,-2.713263238269546,True,0.4484974822291244,13,2.713263238269546
+Dauphin Island CBC,M3,12.583471722773051,14.171493968732381,True,-1.5880222459593298,True,0.5322689297386488,13,1.5880222459593298
+Dauphin Island CBC,M4,12.211163450196343,14.171493968732381,True,-1.960330518536038,True,0.5656654641871568,13,1.960330518536038
+Dauphin Island CBC,M5,11.876728119831606,14.171493968732381,True,-2.2947658489007754,True,0.5943770117179449,13,2.2947658489007754
+Dauphin Island CBC,M6,11.702527359803392,14.171493968732381,True,-2.468966608928989,True,0.6145127870824152,13,2.468966608928989
+"NatureCounts State of Canada's Birds (Canada, breeding, 1970-2022)",pipeline,10.640710583397407,2.54,True,8.100710583397408,False,,0,8.100710583397408
+"NatureCounts State of Canada's Birds (Canada, breeding, 1970-2022)",N0,32.28254447221123,2.54,True,29.74254447221123,False,,0,29.74254447221123
+"NatureCounts State of Canada's Birds (Canada, breeding, 1970-2022)",N1,13.256623144690883,2.54,True,10.716623144690882,False,,0,10.716623144690882
+"NatureCounts State of Canada's Birds (Canada, breeding, 1970-2022)",N2,16.16985222689608,2.54,True,13.62985222689608,False,,0,13.62985222689608
+"NatureCounts State of Canada's Birds (Canada, breeding, 1970-2022)",M1,9.310006768427002,2.54,True,6.7700067684270016,True,,0,6.7700067684270016
+"NatureCounts State of Canada's Birds (Canada, breeding, 1970-2022)",M2,10.54542433193755,2.54,True,8.00542433193755,False,,0,8.00542433193755
+"NatureCounts State of Canada's Birds (Canada, breeding, 1970-2022)",M3,11.763045094403608,2.54,True,9.22304509440361,False,,0,9.22304509440361
+"NatureCounts State of Canada's Birds (Canada, breeding, 1970-2022)",M4,11.432402855716397,2.54,True,8.892402855716398,False,,0,8.892402855716398
+"NatureCounts State of Canada's Birds (Canada, breeding, 1970-2022)",M5,11.067715604081513,2.54,True,8.527715604081514,False,,0,8.527715604081514
+"NatureCounts State of Canada's Birds (Canada, breeding, 1970-2022)",M6,10.640710583397407,2.54,True,8.100710583397408,False,,0,8.100710583397408
+"NatureCounts State of Canada's Birds (Canada, breeding, 2012-2022)",pipeline,10.640710583397407,0.52,True,10.120710583397408,False,,0,10.120710583397408
+"NatureCounts State of Canada's Birds (Canada, breeding, 2012-2022)",N0,32.28254447221123,0.52,True,31.76254447221123,False,,0,31.76254447221123
+"NatureCounts State of Canada's Birds (Canada, breeding, 2012-2022)",N1,13.256623144690883,0.52,True,12.736623144690883,False,,0,12.736623144690883
+"NatureCounts State of Canada's Birds (Canada, breeding, 2012-2022)",N2,16.16985222689608,0.52,True,15.64985222689608,False,,0,15.64985222689608
+"NatureCounts State of Canada's Birds (Canada, breeding, 2012-2022)",M1,9.310006768427002,0.52,True,8.790006768427002,True,,0,8.790006768427002
+"NatureCounts State of Canada's Birds (Canada, breeding, 2012-2022)",M2,10.54542433193755,0.52,True,10.02542433193755,True,,0,10.02542433193755
+"NatureCounts State of Canada's Birds (Canada, breeding, 2012-2022)",M3,11.763045094403608,0.52,True,11.243045094403609,False,,0,11.243045094403609
+"NatureCounts State of Canada's Birds (Canada, breeding, 2012-2022)",M4,11.432402855716397,0.52,True,10.912402855716397,False,,0,10.912402855716397
+"NatureCounts State of Canada's Birds (Canada, breeding, 2012-2022)",M5,11.067715604081513,0.52,True,10.547715604081514,False,,0,10.547715604081514
+"NatureCounts State of Canada's Birds (Canada, breeding, 2012-2022)",M6,10.640710583397407,0.52,True,10.120710583397408,False,,0,10.120710583397408
+"NatureCounts State of Canada's Birds (Eagle Crossing, SW Quebec, Canada, spring, 1980-2018)",pipeline,10.640710583397407,-1.488806,False,12.129516583397407,False,,0,12.129516583397407
+"NatureCounts State of Canada's Birds (Eagle Crossing, SW Quebec, Canada, spring, 1980-2018)",N0,32.28254447221123,-1.488806,False,33.771350472211225,False,,0,33.771350472211225
+"NatureCounts State of Canada's Birds (Eagle Crossing, SW Quebec, Canada, spring, 1980-2018)",N1,13.256623144690883,-1.488806,False,14.745429144690883,False,,0,14.745429144690883
+"NatureCounts State of Canada's Birds (Eagle Crossing, SW Quebec, Canada, spring, 1980-2018)",N2,16.16985222689608,-1.488806,False,17.65865822689608,False,,0,17.65865822689608
+"NatureCounts State of Canada's Birds (Eagle Crossing, SW Quebec, Canada, spring, 1980-2018)",M1,9.310006768427002,-1.488806,False,10.798812768427002,False,,0,10.798812768427002
+"NatureCounts State of Canada's Birds (Eagle Crossing, SW Quebec, Canada, spring, 1980-2018)",M2,10.54542433193755,-1.488806,False,12.03423033193755,False,,0,12.03423033193755
+"NatureCounts State of Canada's Birds (Eagle Crossing, SW Quebec, Canada, spring, 1980-2018)",M3,11.763045094403608,-1.488806,False,13.251851094403609,False,,0,13.251851094403609
+"NatureCounts State of Canada's Birds (Eagle Crossing, SW Quebec, Canada, spring, 1980-2018)",M4,11.432402855716397,-1.488806,False,12.921208855716397,False,,0,12.921208855716397
+"NatureCounts State of Canada's Birds (Eagle Crossing, SW Quebec, Canada, spring, 1980-2018)",M5,11.067715604081513,-1.488806,False,12.556521604081514,False,,0,12.556521604081514
+"NatureCounts State of Canada's Birds (Eagle Crossing, SW Quebec, Canada, spring, 1980-2018)",M6,10.640710583397407,-1.488806,False,12.129516583397407,False,,0,12.129516583397407
+"NatureCounts State of Canada's Birds (Holiday Beach Hawk Watch, fall, 1979-2019)",pipeline,10.640710583397407,0.10005,True,10.540660583397408,False,,0,10.540660583397408
+"NatureCounts State of Canada's Birds (Holiday Beach Hawk Watch, fall, 1979-2019)",N0,32.28254447221123,0.10005,True,32.182494472211225,False,,0,32.182494472211225
+"NatureCounts State of Canada's Birds (Holiday Beach Hawk Watch, fall, 1979-2019)",N1,13.256623144690883,0.10005,True,13.156573144690883,False,,0,13.156573144690883
+"NatureCounts State of Canada's Birds (Holiday Beach Hawk Watch, fall, 1979-2019)",N2,16.16985222689608,0.10005,True,16.06980222689608,False,,0,16.06980222689608
+"NatureCounts State of Canada's Birds (Holiday Beach Hawk Watch, fall, 1979-2019)",M1,9.310006768427002,0.10005,True,9.209956768427002,False,,0,9.209956768427002
+"NatureCounts State of Canada's Birds (Holiday Beach Hawk Watch, fall, 1979-2019)",M2,10.54542433193755,0.10005,True,10.44537433193755,False,,0,10.44537433193755
+"NatureCounts State of Canada's Birds (Holiday Beach Hawk Watch, fall, 1979-2019)",M3,11.763045094403608,0.10005,True,11.662995094403609,False,,0,11.662995094403609
+"NatureCounts State of Canada's Birds (Holiday Beach Hawk Watch, fall, 1979-2019)",M4,11.432402855716397,0.10005,True,11.332352855716397,False,,0,11.332352855716397
+"NatureCounts State of Canada's Birds (Holiday Beach Hawk Watch, fall, 1979-2019)",M5,11.067715604081513,0.10005,True,10.967665604081514,False,,0,10.967665604081514
+"NatureCounts State of Canada's Birds (Holiday Beach Hawk Watch, fall, 1979-2019)",M6,10.640710583397407,0.10005,True,10.540660583397408,False,,0,10.540660583397408
+"NatureCounts State of Canada's Birds (Montreal West Island Hawkwatch, fall, 1990-2019)",pipeline,10.640710583397407,-3.535971,False,14.176681583397407,False,,0,14.176681583397407
+"NatureCounts State of Canada's Birds (Montreal West Island Hawkwatch, fall, 1990-2019)",N0,32.28254447221123,-3.535971,False,35.81851547221123,False,,0,35.81851547221123
+"NatureCounts State of Canada's Birds (Montreal West Island Hawkwatch, fall, 1990-2019)",N1,13.256623144690883,-3.535971,False,16.79259414469088,False,,0,16.79259414469088
+"NatureCounts State of Canada's Birds (Montreal West Island Hawkwatch, fall, 1990-2019)",N2,16.16985222689608,-3.535971,False,19.70582322689608,False,,0,19.70582322689608
+"NatureCounts State of Canada's Birds (Montreal West Island Hawkwatch, fall, 1990-2019)",M1,9.310006768427002,-3.535971,False,12.845977768427002,False,,0,12.845977768427002
+"NatureCounts State of Canada's Birds (Montreal West Island Hawkwatch, fall, 1990-2019)",M2,10.54542433193755,-3.535971,False,14.08139533193755,False,,0,14.08139533193755
+"NatureCounts State of Canada's Birds (Montreal West Island Hawkwatch, fall, 1990-2019)",M3,11.763045094403608,-3.535971,False,15.299016094403608,False,,0,15.299016094403608
+"NatureCounts State of Canada's Birds (Montreal West Island Hawkwatch, fall, 1990-2019)",M4,11.432402855716397,-3.535971,False,14.968373855716397,False,,0,14.968373855716397
+"NatureCounts State of Canada's Birds (Montreal West Island Hawkwatch, fall, 1990-2019)",M5,11.067715604081513,-3.535971,False,14.603686604081513,False,,0,14.603686604081513
+"NatureCounts State of Canada's Birds (Montreal West Island Hawkwatch, fall, 1990-2019)",M6,10.640710583397407,-3.535971,False,14.176681583397407,False,,0,14.176681583397407
+"NatureCounts State of Canada's Birds (Niagara Peninsula Hawkwatch - Beamer Conservation Area, spring, 1975-2019)",pipeline,10.640710583397407,2.326654,True,8.314056583397408,False,,0,8.314056583397408
+"NatureCounts State of Canada's Birds (Niagara Peninsula Hawkwatch - Beamer Conservation Area, spring, 1975-2019)",N0,32.28254447221123,2.326654,True,29.955890472211227,False,,0,29.955890472211227
+"NatureCounts State of Canada's Birds (Niagara Peninsula Hawkwatch - Beamer Conservation Area, spring, 1975-2019)",N1,13.256623144690883,2.326654,True,10.929969144690883,False,,0,10.929969144690883
+"NatureCounts State of Canada's Birds (Niagara Peninsula Hawkwatch - Beamer Conservation Area, spring, 1975-2019)",N2,16.16985222689608,2.326654,True,13.84319822689608,False,,0,13.84319822689608
+"NatureCounts State of Canada's Birds (Niagara Peninsula Hawkwatch - Beamer Conservation Area, spring, 1975-2019)",M1,9.310006768427002,2.326654,True,6.983352768427002,True,,0,6.983352768427002
+"NatureCounts State of Canada's Birds (Niagara Peninsula Hawkwatch - Beamer Conservation Area, spring, 1975-2019)",M2,10.54542433193755,2.326654,True,8.21877033193755,False,,0,8.21877033193755
+"NatureCounts State of Canada's Birds (Niagara Peninsula Hawkwatch - Beamer Conservation Area, spring, 1975-2019)",M3,11.763045094403608,2.326654,True,9.436391094403609,False,,0,9.436391094403609
+"NatureCounts State of Canada's Birds (Niagara Peninsula Hawkwatch - Beamer Conservation Area, spring, 1975-2019)",M4,11.432402855716397,2.326654,True,9.105748855716397,False,,0,9.105748855716397
+"NatureCounts State of Canada's Birds (Niagara Peninsula Hawkwatch - Beamer Conservation Area, spring, 1975-2019)",M5,11.067715604081513,2.326654,True,8.741061604081514,False,,0,8.741061604081514
+"NatureCounts State of Canada's Birds (Niagara Peninsula Hawkwatch - Beamer Conservation Area, spring, 1975-2019)",M6,10.640710583397407,2.326654,True,8.314056583397408,False,,0,8.314056583397408
+"NatureCounts State of Canada's Birds (Observatoire d'oiseaux de Tadoussac 1, fall, 1994-2019)",pipeline,10.640710583397407,-4.59126,False,15.231970583397407,False,,0,15.231970583397407
+"NatureCounts State of Canada's Birds (Observatoire d'oiseaux de Tadoussac 1, fall, 1994-2019)",N0,32.28254447221123,-4.59126,False,36.873804472211226,False,,0,36.873804472211226
+"NatureCounts State of Canada's Birds (Observatoire d'oiseaux de Tadoussac 1, fall, 1994-2019)",N1,13.256623144690883,-4.59126,False,17.847883144690883,False,,0,17.847883144690883
+"NatureCounts State of Canada's Birds (Observatoire d'oiseaux de Tadoussac 1, fall, 1994-2019)",N2,16.16985222689608,-4.59126,False,20.76111222689608,False,,0,20.76111222689608
+"NatureCounts State of Canada's Birds (Observatoire d'oiseaux de Tadoussac 1, fall, 1994-2019)",M1,9.310006768427002,-4.59126,False,13.901266768427002,False,,0,13.901266768427002
+"NatureCounts State of Canada's Birds (Observatoire d'oiseaux de Tadoussac 1, fall, 1994-2019)",M2,10.54542433193755,-4.59126,False,15.13668433193755,False,,0,15.13668433193755
+"NatureCounts State of Canada's Birds (Observatoire d'oiseaux de Tadoussac 1, fall, 1994-2019)",M3,11.763045094403608,-4.59126,False,16.354305094403607,False,,0,16.354305094403607
+"NatureCounts State of Canada's Birds (Observatoire d'oiseaux de Tadoussac 1, fall, 1994-2019)",M4,11.432402855716397,-4.59126,False,16.023662855716395,False,,0,16.023662855716395
+"NatureCounts State of Canada's Birds (Observatoire d'oiseaux de Tadoussac 1, fall, 1994-2019)",M5,11.067715604081513,-4.59126,False,15.658975604081514,False,,0,15.658975604081514
+"NatureCounts State of Canada's Birds (Observatoire d'oiseaux de Tadoussac 1, fall, 1994-2019)",M6,10.640710583397407,-4.59126,False,15.231970583397407,False,,0,15.231970583397407
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Alabama, breeding (June), 1966-2022)",pipeline,10.640710583397407,4.51,True,6.130710583397407,True,,0,6.130710583397407
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Alabama, breeding (June), 1966-2022)",N0,32.28254447221123,4.51,True,27.77254447221123,False,,0,27.77254447221123
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Alabama, breeding (June), 1966-2022)",N1,13.256623144690883,4.51,True,8.746623144690883,True,,0,8.746623144690883
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Alabama, breeding (June), 1966-2022)",N2,16.16985222689608,4.51,True,11.65985222689608,False,,0,11.65985222689608
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Alabama, breeding (June), 1966-2022)",M1,9.310006768427002,4.51,True,4.800006768427002,True,,0,4.800006768427002
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Alabama, breeding (June), 1966-2022)",M2,10.54542433193755,4.51,True,6.03542433193755,True,,0,6.03542433193755
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Alabama, breeding (June), 1966-2022)",M3,11.763045094403608,4.51,True,7.253045094403609,True,,0,7.253045094403609
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Alabama, breeding (June), 1966-2022)",M4,11.432402855716397,4.51,True,6.922402855716397,True,,0,6.922402855716397
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Alabama, breeding (June), 1966-2022)",M5,11.067715604081513,4.51,True,6.557715604081514,True,,0,6.557715604081514
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Alabama, breeding (June), 1966-2022)",M6,10.640710583397407,4.51,True,6.130710583397407,True,,0,6.130710583397407
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Alabama, breeding (June), 1993-2022)",pipeline,10.640710583397407,5.72,True,4.920710583397407,True,,0,4.920710583397407
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Alabama, breeding (June), 1993-2022)",N0,32.28254447221123,5.72,True,26.56254447221123,False,,0,26.56254447221123
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Alabama, breeding (June), 1993-2022)",N1,13.256623144690883,5.72,True,7.536623144690883,True,,0,7.536623144690883
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Alabama, breeding (June), 1993-2022)",N2,16.16985222689608,5.72,True,10.44985222689608,True,,0,10.44985222689608
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Alabama, breeding (June), 1993-2022)",M1,9.310006768427002,5.72,True,3.590006768427002,True,,0,3.590006768427002
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Alabama, breeding (June), 1993-2022)",M2,10.54542433193755,5.72,True,4.82542433193755,True,,0,4.82542433193755
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Alabama, breeding (June), 1993-2022)",M3,11.763045094403608,5.72,True,6.043045094403609,True,,0,6.043045094403609
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Alabama, breeding (June), 1993-2022)",M4,11.432402855716397,5.72,True,5.712402855716397,True,,0,5.712402855716397
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Alabama, breeding (June), 1993-2022)",M5,11.067715604081513,5.72,True,5.347715604081514,True,,0,5.347715604081514
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Alabama, breeding (June), 1993-2022)",M6,10.640710583397407,5.72,True,4.920710583397407,True,,0,4.920710583397407
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Ontario, breeding (June), 1966-2022)",pipeline,10.640710583397407,3.06,True,7.580710583397407,False,,0,7.580710583397407
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Ontario, breeding (June), 1966-2022)",N0,32.28254447221123,3.06,True,29.22254447221123,False,,0,29.22254447221123
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Ontario, breeding (June), 1966-2022)",N1,13.256623144690883,3.06,True,10.196623144690882,False,,0,10.196623144690882
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Ontario, breeding (June), 1966-2022)",N2,16.16985222689608,3.06,True,13.109852226896079,False,,0,13.109852226896079
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Ontario, breeding (June), 1966-2022)",M1,9.310006768427002,3.06,True,6.250006768427001,True,,0,6.250006768427001
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Ontario, breeding (June), 1966-2022)",M2,10.54542433193755,3.06,True,7.4854243319375495,True,,0,7.4854243319375495
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Ontario, breeding (June), 1966-2022)",M3,11.763045094403608,3.06,True,8.703045094403608,True,,0,8.703045094403608
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Ontario, breeding (June), 1966-2022)",M4,11.432402855716397,3.06,True,8.372402855716397,True,,0,8.372402855716397
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Ontario, breeding (June), 1966-2022)",M5,11.067715604081513,3.06,True,8.007715604081513,True,,0,8.007715604081513
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Ontario, breeding (June), 1966-2022)",M6,10.640710583397407,3.06,True,7.580710583397407,True,,0,7.580710583397407
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Ontario, breeding (June), 1993-2022)",pipeline,10.640710583397407,3.68,True,6.9607105833974074,True,,0,6.9607105833974074
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Ontario, breeding (June), 1993-2022)",N0,32.28254447221123,3.68,True,28.60254447221123,False,,0,28.60254447221123
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Ontario, breeding (June), 1993-2022)",N1,13.256623144690883,3.68,True,9.576623144690883,True,,0,9.576623144690883
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Ontario, breeding (June), 1993-2022)",N2,16.16985222689608,3.68,True,12.48985222689608,False,,0,12.48985222689608
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Ontario, breeding (June), 1993-2022)",M1,9.310006768427002,3.68,True,5.630006768427002,True,,0,5.630006768427002
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Ontario, breeding (June), 1993-2022)",M2,10.54542433193755,3.68,True,6.86542433193755,True,,0,6.86542433193755
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Ontario, breeding (June), 1993-2022)",M3,11.763045094403608,3.68,True,8.083045094403609,True,,0,8.083045094403609
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Ontario, breeding (June), 1993-2022)",M4,11.432402855716397,3.68,True,7.752402855716397,True,,0,7.752402855716397
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Ontario, breeding (June), 1993-2022)",M5,11.067715604081513,3.68,True,7.387715604081514,True,,0,7.387715604081514
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Ontario, breeding (June), 1993-2022)",M6,10.640710583397407,3.68,True,6.9607105833974074,True,,0,6.9607105833974074
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Southeastern Coastal Plain (BCR 27), breeding (June), 1966-2022)",pipeline,10.640710583397407,2.2,True,8.440710583397408,False,,0,8.440710583397408
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Southeastern Coastal Plain (BCR 27), breeding (June), 1966-2022)",N0,32.28254447221123,2.2,True,30.08254447221123,False,,0,30.08254447221123
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Southeastern Coastal Plain (BCR 27), breeding (June), 1966-2022)",N1,13.256623144690883,2.2,True,11.056623144690882,False,,0,11.056623144690882
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Southeastern Coastal Plain (BCR 27), breeding (June), 1966-2022)",N2,16.16985222689608,2.2,True,13.96985222689608,False,,0,13.96985222689608
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Southeastern Coastal Plain (BCR 27), breeding (June), 1966-2022)",M1,9.310006768427002,2.2,True,7.110006768427001,True,,0,7.110006768427001
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Southeastern Coastal Plain (BCR 27), breeding (June), 1966-2022)",M2,10.54542433193755,2.2,True,8.34542433193755,False,,0,8.34542433193755
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Southeastern Coastal Plain (BCR 27), breeding (June), 1966-2022)",M3,11.763045094403608,2.2,True,9.56304509440361,False,,0,9.56304509440361
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Southeastern Coastal Plain (BCR 27), breeding (June), 1966-2022)",M4,11.432402855716397,2.2,True,9.232402855716398,False,,0,9.232402855716398
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Southeastern Coastal Plain (BCR 27), breeding (June), 1966-2022)",M5,11.067715604081513,2.2,True,8.867715604081514,False,,0,8.867715604081514
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Southeastern Coastal Plain (BCR 27), breeding (June), 1966-2022)",M6,10.640710583397407,2.2,True,8.440710583397408,False,,0,8.440710583397408
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Southeastern Coastal Plain (BCR 27), breeding (June), 1993-2022)",pipeline,10.640710583397407,2.38,True,8.260710583397408,False,,0,8.260710583397408
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Southeastern Coastal Plain (BCR 27), breeding (June), 1993-2022)",N0,32.28254447221123,2.38,True,29.90254447221123,False,,0,29.90254447221123
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Southeastern Coastal Plain (BCR 27), breeding (June), 1993-2022)",N1,13.256623144690883,2.38,True,10.876623144690882,False,,0,10.876623144690882
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Southeastern Coastal Plain (BCR 27), breeding (June), 1993-2022)",N2,16.16985222689608,2.38,True,13.78985222689608,False,,0,13.78985222689608
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Southeastern Coastal Plain (BCR 27), breeding (June), 1993-2022)",M1,9.310006768427002,2.38,True,6.930006768427002,True,,0,6.930006768427002
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Southeastern Coastal Plain (BCR 27), breeding (June), 1993-2022)",M2,10.54542433193755,2.38,True,8.165424331937551,False,,0,8.165424331937551
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Southeastern Coastal Plain (BCR 27), breeding (June), 1993-2022)",M3,11.763045094403608,2.38,True,9.38304509440361,False,,0,9.38304509440361
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Southeastern Coastal Plain (BCR 27), breeding (June), 1993-2022)",M4,11.432402855716397,2.38,True,9.052402855716398,False,,0,9.052402855716398
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Southeastern Coastal Plain (BCR 27), breeding (June), 1993-2022)",M5,11.067715604081513,2.38,True,8.687715604081514,False,,0,8.687715604081514
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Southeastern Coastal Plain (BCR 27), breeding (June), 1993-2022)",M6,10.640710583397407,2.38,True,8.260710583397408,False,,0,8.260710583397408

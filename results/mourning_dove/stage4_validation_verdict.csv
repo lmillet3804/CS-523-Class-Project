@@ -1,0 +1,15 @@
+source,naive_N1_abs_diff,pipeline_abs_diff,pipeline_closer,direction_agrees,intervals_overlap
+"CBC Trend Viewer, Alabama stratum (2013-2023)",7.656154579903351,2.365220896056563,True,False,True
+"CBC Trend Viewer, BCR 27 (2013-2023)",10.278613042214587,4.987679358367799,True,False,True
+Dauphin Island CBC,0.4845916324856745,4.1807000114626165,False,True,True
+"NatureCounts State of Canada's Birds (Canada, Winter, 1970-2021)",0.03619649309103057,4.335455177349934,False,True,True
+"NatureCounts State of Canada's Birds (Canada, breeding, 1970-2022)",5.01004050690897,0.710781822650066,True,True,True
+"NatureCounts State of Canada's Birds (Canada, breeding, 2012-2022)",4.790040506908969,0.490781822650066,True,True,True
+"USFWS Mourning Dove Population Status 2025 (Seamans 2025), Table 1 (BBS) (Alabama, breeding (BBS), 1966-2024)",7.2000405069089695,2.9007818226500657,True,False,True
+"USFWS Mourning Dove Population Status 2025 (Seamans 2025), Table 1 (BBS) (Alabama, breeding (BBS), 2015-2024)",7.11004050690897,2.810781822650066,True,False,True
+"USFWS Mourning Dove Population Status 2025 (Seamans 2025), Table 1 (BBS) (Eastern Management Unit, breeding (BBS), 1966-2024)",6.30004050690897,2.0007818226500658,True,True,True
+"USFWS Mourning Dove Population Status 2025 (Seamans 2025), Table 1 (BBS) (Eastern Management Unit, breeding (BBS), 2015-2024)",7.19004050690897,2.890781822650066,True,False,True
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Alabama, breeding (June), 1966-2022)",7.120040506908969,2.820781822650066,True,False,True
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Alabama, breeding (June), 1993-2022)",7.22004050690897,2.920781822650066,True,False,True
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Southeastern Coastal Plain (BCR 27), breeding (June), 1966-2022)",6.7800405069089695,2.4807818226500657,True,False,True
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Southeastern Coastal Plain (BCR 27), breeding (June), 1993-2022)",7.0300405069089695,2.7307818226500657,True,False,True

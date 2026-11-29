@@ -1,0 +1,10 @@
+source,naive_N1_abs_diff,pipeline_abs_diff,pipeline_closer,direction_agrees,intervals_overlap
+"ACBS (standardised surveys, same data source)",40.11478963963255,24.287453733390013,True,False,True
+"CBC Trend Viewer, Alabama stratum (2013-2023)",13.46364987887715,16.509775378384994,False,True,False
+"CBC Trend Viewer, BCR 27 (2013-2023)",22.225881745187046,25.272007244694887,False,True,False
+Dauphin Island CBC,20.920751893991223,20.569942678245816,True,True,False
+"NatureCounts State of Canada's Birds (Continental, Winter, 1970-2021)",23.02922707889632,22.15855408228936,True,False,False
+"NatureCounts State of Canada's Birds (North America, fall, 1980-2019)",18.541164078896323,17.67049108228936,True,True,False
+"NatureCounts State of Canada's Birds (North America, fall, 2004-2019)",18.48388807889632,17.61321508228936,True,True,False
+"Smith et al. 2023 (ISS, ACSS and Ontario Shorebird Survey) (North America, survey-wide, fall migration, 1980-2019)",18.54116398210541,17.670490985498454,True,True,False
+"Smith et al. 2023 (ISS, ACSS and Ontario Shorebird Survey) (North America, survey-wide, fall migration, 2004-2019)",18.483888288661973,17.61321529205501,True,True,False

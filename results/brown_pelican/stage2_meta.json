@@ -1,0 +1,69 @@
+{
+  "species": "brown_pelican",
+  "ran_at": "2026-11-29T01:37:12",
+  "B": 200,
+  "seed": 1,
+  "min_checklists": 30,
+  "years_used": [
+    2012,
+    2013,
+    2014,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "n_checklists": 1202,
+  "trend": {
+    "pct_per_year": 3.29594624571021,
+    "pct_median": 3.275450569758103,
+    "ci_lo": -1.5282914451687355,
+    "ci_hi": 7.01218254073775,
+    "share_negative": 0.07,
+    "n_draws": 200,
+    "point_is_median": false
+  },
+  "spec": {
+    "name": "full",
+    "terms": [
+      "effort",
+      "season",
+      "habitat",
+      "detect",
+      "skill"
+    ],
+    "k": 2,
+    "strata": [
+      "zone",
+      "week",
+      "season_year",
+      "dur_bin"
+    ],
+    "observer_boot": true,
+    "std_zone": "central_beach"
+  },
+  "filters": {
+    "season": "winter",
+    "habitat": "beach",
+    "max_duration": 300,
+    "max_distance": 5,
+    "max_observers": 10,
+    "protocols": [
+      "P21",
+      "P22"
+    ],
+    "exclude_structured": true,
+    "exclude_cbc_day": true,
+    "media_only": false,
+    "exclude_season_years": [],
+    "min_year": null,
+    "max_year": null
+  }
+}

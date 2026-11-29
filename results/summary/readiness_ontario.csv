@@ -1,0 +1,181 @@
+site,species,season,habitat,checklists,detections,usable_years,first_year,last_year,encounter_rate,x_share,flag
+Presqu'ile (Lake Ontario),Sanderling,fall,beach,1945,1066,15,2012.0,2026.0,0.5480719794344473,0.03189493433395872,ready
+Presqu'ile (Lake Ontario),Sanderling,fall,all,6878,1428,16,2011.0,2026.0,0.20761849374818261,0.03361344537815126,ready
+Presqu'ile (Lake Ontario),Sanderling,spring,beach,1088,113,8,2018.0,2026.0,0.10386029411764706,0.008849557522123894,marginal
+Presqu'ile (Lake Ontario),Sanderling,spring,all,8382,155,12,2012.0,2026.0,0.01849200668098306,0.012903225806451613,marginal
+Presqu'ile (Lake Ontario),Dunlin,fall,beach,1888,331,14,2012.0,2026.0,0.1753177966101695,0.006042296072507553,ready
+Presqu'ile (Lake Ontario),Dunlin,fall,all,6657,482,15,2011.0,2026.0,0.07240498723148565,0.022821576763485476,ready
+Presqu'ile (Lake Ontario),Dunlin,spring,beach,1189,339,11,2015.0,2026.0,0.2851135407905803,0.02064896755162242,ready
+Presqu'ile (Lake Ontario),Dunlin,spring,all,9371,548,16,2011.0,2026.0,0.05847828406786896,0.023722627737226276,ready
+Presqu'ile (Lake Ontario),Laughing Gull,fall,beach,0,0,0,,,,,too thin
+Presqu'ile (Lake Ontario),Laughing Gull,fall,all,0,0,0,,,,,too thin
+Presqu'ile (Lake Ontario),Laughing Gull,spring,beach,76,4,1,2019.0,2019.0,0.05263157894736842,0.0,too thin
+Presqu'ile (Lake Ontario),Laughing Gull,spring,all,745,6,1,2019.0,2019.0,0.008053691275167786,0.0,too thin
+Presqu'ile (Lake Ontario),Brown Pelican,fall,beach,0,0,0,,,,,too thin
+Presqu'ile (Lake Ontario),Brown Pelican,fall,all,0,0,0,,,,,too thin
+Presqu'ile (Lake Ontario),Brown Pelican,spring,beach,0,0,0,,,,,too thin
+Presqu'ile (Lake Ontario),Brown Pelican,spring,all,0,0,0,,,,,too thin
+Presqu'ile (Lake Ontario),Royal Tern,fall,beach,0,0,0,,,,,too thin
+Presqu'ile (Lake Ontario),Royal Tern,fall,all,0,0,0,,,,,too thin
+Presqu'ile (Lake Ontario),Royal Tern,spring,beach,0,0,0,,,,,too thin
+Presqu'ile (Lake Ontario),Royal Tern,spring,all,0,0,0,,,,,too thin
+Presqu'ile (Lake Ontario),Black Skimmer,fall,beach,0,0,0,,,,,too thin
+Presqu'ile (Lake Ontario),Black Skimmer,fall,all,0,0,0,,,,,too thin
+Presqu'ile (Lake Ontario),Black Skimmer,spring,beach,0,0,0,,,,,too thin
+Presqu'ile (Lake Ontario),Black Skimmer,spring,all,0,0,0,,,,,too thin
+Presqu'ile (Lake Ontario),Double-crested Cormorant,fall,beach,1945,1336,15,2012.0,2026.0,0.6868894601542417,0.1968562874251497,ready
+Presqu'ile (Lake Ontario),Double-crested Cormorant,fall,all,6878,3116,16,2011.0,2026.0,0.4530386740331492,0.16238767650834404,ready
+Presqu'ile (Lake Ontario),Double-crested Cormorant,spring,beach,1189,788,11,2015.0,2026.0,0.6627417998317914,0.21573604060913706,ready
+Presqu'ile (Lake Ontario),Double-crested Cormorant,spring,all,9371,4750,16,2011.0,2026.0,0.5068829367196671,0.13136842105263158,ready
+Presqu'ile (Lake Ontario),Great Blue Heron,fall,beach,1888,151,14,2012.0,2026.0,0.07997881355932203,0.006622516556291391,marginal
+Presqu'ile (Lake Ontario),Great Blue Heron,fall,all,6878,838,16,2011.0,2026.0,0.12183774353009595,0.010739856801909307,ready
+Presqu'ile (Lake Ontario),Great Blue Heron,spring,beach,987,41,6,2019.0,2026.0,0.04154002026342452,0.0,too thin
+Presqu'ile (Lake Ontario),Great Blue Heron,spring,all,9341,534,15,2012.0,2026.0,0.057167326838668236,0.011235955056179775,ready
+Presqu'ile (Lake Ontario),Osprey,fall,beach,1804,85,12,2014.0,2026.0,0.04711751662971175,0.011764705882352941,too thin
+Presqu'ile (Lake Ontario),Osprey,fall,all,6878,505,16,2011.0,2026.0,0.07342250654259959,0.011881188118811881,ready
+Presqu'ile (Lake Ontario),Osprey,spring,beach,956,43,7,2016.0,2026.0,0.04497907949790795,0.0,too thin
+Presqu'ile (Lake Ontario),Osprey,spring,all,9341,810,15,2012.0,2026.0,0.08671448453056418,0.006172839506172839,ready
+Presqu'ile (Lake Ontario),Red-winged Blackbird,fall,beach,1774,194,12,2012.0,2026.0,0.10935738444193913,0.030927835051546393,marginal
+Presqu'ile (Lake Ontario),Red-winged Blackbird,fall,all,6878,1832,16,2011.0,2026.0,0.26635649898226227,0.043668122270742356,ready
+Presqu'ile (Lake Ontario),Red-winged Blackbird,spring,beach,1189,892,11,2015.0,2026.0,0.7502102607232969,0.08632286995515695,ready
+Presqu'ile (Lake Ontario),Red-winged Blackbird,spring,all,9341,6570,15,2012.0,2026.0,0.7033508189701316,0.08721461187214612,ready
+Presqu'ile (Lake Ontario),Northern Mockingbird,fall,beach,0,0,0,,,,,too thin
+Presqu'ile (Lake Ontario),Northern Mockingbird,fall,all,0,0,0,,,,,too thin
+Presqu'ile (Lake Ontario),Northern Mockingbird,spring,beach,0,0,0,,,,,too thin
+Presqu'ile (Lake Ontario),Northern Mockingbird,spring,all,2456,15,3,2014.0,2026.0,0.0061074918566775245,0.0,too thin
+Presqu'ile (Lake Ontario),Northern Cardinal,fall,beach,1832,177,13,2012.0,2026.0,0.09661572052401747,0.005649717514124294,marginal
+Presqu'ile (Lake Ontario),Northern Cardinal,fall,all,6878,1875,16,2011.0,2026.0,0.2726083163710381,0.0064,ready
+Presqu'ile (Lake Ontario),Northern Cardinal,spring,beach,1125,281,9,2018.0,2026.0,0.24977777777777777,0.0071174377224199285,ready
+Presqu'ile (Lake Ontario),Northern Cardinal,spring,all,9341,3350,15,2012.0,2026.0,0.35863397923134566,0.010746268656716417,ready
+Presqu'ile (Lake Ontario),Blue Jay,fall,beach,1945,665,15,2012.0,2026.0,0.34190231362467866,0.03458646616541353,ready
+Presqu'ile (Lake Ontario),Blue Jay,fall,all,6878,3613,16,2011.0,2026.0,0.5252980517592324,0.039025740381954055,ready
+Presqu'ile (Lake Ontario),Blue Jay,spring,beach,1159,342,10,2016.0,2026.0,0.29508196721311475,0.038011695906432746,ready
+Presqu'ile (Lake Ontario),Blue Jay,spring,all,9371,3963,16,2011.0,2026.0,0.42290043752000855,0.024224072672218017,ready
+Presqu'ile (Lake Ontario),Mourning Dove,fall,beach,1945,521,15,2012.0,2026.0,0.267866323907455,0.02111324376199616,ready
+Presqu'ile (Lake Ontario),Mourning Dove,fall,all,6878,2558,16,2011.0,2026.0,0.37191043908112825,0.02580140734949179,ready
+Presqu'ile (Lake Ontario),Mourning Dove,spring,beach,1189,420,11,2015.0,2026.0,0.35323801513877207,0.016666666666666666,ready
+Presqu'ile (Lake Ontario),Mourning Dove,spring,all,9371,4088,16,2011.0,2026.0,0.4362394621705261,0.025440313111545987,ready
+Presqu'ile (Lake Ontario),European Starling,fall,beach,1752,155,12,2012.0,2026.0,0.0884703196347032,0.0064516129032258064,marginal
+Presqu'ile (Lake Ontario),European Starling,fall,all,6878,1402,16,2011.0,2026.0,0.20383832509450422,0.03281027104136947,ready
+Presqu'ile (Lake Ontario),European Starling,spring,beach,1189,265,11,2015.0,2026.0,0.22287636669470143,0.03773584905660377,ready
+Presqu'ile (Lake Ontario),European Starling,spring,all,9341,3053,15,2012.0,2026.0,0.32683866823680546,0.04749426793318048,ready
+Hamilton beach strip (Lake Ontario),Sanderling,fall,beach,2801,597,15,2012.0,2026.0,0.21313816494109247,0.005025125628140704,ready
+Hamilton beach strip (Lake Ontario),Sanderling,fall,all,6625,1036,16,2011.0,2026.0,0.15637735849056603,0.004826254826254826,ready
+Hamilton beach strip (Lake Ontario),Sanderling,spring,beach,531,29,3,2023.0,2026.0,0.054613935969868174,0.0,too thin
+Hamilton beach strip (Lake Ontario),Sanderling,spring,all,1751,36,5,2016.0,2026.0,0.020559680182752713,0.0,too thin
+Hamilton beach strip (Lake Ontario),Dunlin,fall,beach,1273,17,5,2018.0,2026.0,0.01335428122545169,0.0,too thin
+Hamilton beach strip (Lake Ontario),Dunlin,fall,all,6087,238,14,2012.0,2026.0,0.039099720716280595,0.012605042016806723,ready
+Hamilton beach strip (Lake Ontario),Dunlin,spring,beach,570,40,4,2019.0,2026.0,0.07017543859649122,0.0,too thin
+Hamilton beach strip (Lake Ontario),Dunlin,spring,all,4318,488,14,2013.0,2026.0,0.11301528485409912,0.028688524590163935,ready
+Hamilton beach strip (Lake Ontario),Laughing Gull,fall,beach,0,0,0,,,,,too thin
+Hamilton beach strip (Lake Ontario),Laughing Gull,fall,all,0,0,0,,,,,too thin
+Hamilton beach strip (Lake Ontario),Laughing Gull,spring,beach,0,0,0,,,,,too thin
+Hamilton beach strip (Lake Ontario),Laughing Gull,spring,all,0,0,0,,,,,too thin
+Hamilton beach strip (Lake Ontario),Brown Pelican,fall,beach,0,0,0,,,,,too thin
+Hamilton beach strip (Lake Ontario),Brown Pelican,fall,all,0,0,0,,,,,too thin
+Hamilton beach strip (Lake Ontario),Brown Pelican,spring,beach,0,0,0,,,,,too thin
+Hamilton beach strip (Lake Ontario),Brown Pelican,spring,all,0,0,0,,,,,too thin
+Hamilton beach strip (Lake Ontario),Royal Tern,fall,beach,0,0,0,,,,,too thin
+Hamilton beach strip (Lake Ontario),Royal Tern,fall,all,0,0,0,,,,,too thin
+Hamilton beach strip (Lake Ontario),Royal Tern,spring,beach,0,0,0,,,,,too thin
+Hamilton beach strip (Lake Ontario),Royal Tern,spring,all,0,0,0,,,,,too thin
+Hamilton beach strip (Lake Ontario),Black Skimmer,fall,beach,0,0,0,,,,,too thin
+Hamilton beach strip (Lake Ontario),Black Skimmer,fall,all,0,0,0,,,,,too thin
+Hamilton beach strip (Lake Ontario),Black Skimmer,spring,beach,0,0,0,,,,,too thin
+Hamilton beach strip (Lake Ontario),Black Skimmer,spring,all,0,0,0,,,,,too thin
+Hamilton beach strip (Lake Ontario),Double-crested Cormorant,fall,beach,2801,2423,15,2012.0,2026.0,0.8650481970724742,0.08749484110606685,ready
+Hamilton beach strip (Lake Ontario),Double-crested Cormorant,fall,all,6625,5742,16,2011.0,2026.0,0.8667169811320755,0.11024033437826541,ready
+Hamilton beach strip (Lake Ontario),Double-crested Cormorant,spring,beach,1079,674,10,2013.0,2026.0,0.6246524559777572,0.06231454005934718,ready
+Hamilton beach strip (Lake Ontario),Double-crested Cormorant,spring,all,4382,2979,15,2012.0,2026.0,0.6798265632131447,0.10607586438402149,ready
+Hamilton beach strip (Lake Ontario),Great Blue Heron,fall,beach,2801,352,15,2012.0,2026.0,0.12566940378436273,0.008522727272727272,ready
+Hamilton beach strip (Lake Ontario),Great Blue Heron,fall,all,6625,2522,16,2011.0,2026.0,0.3806792452830189,0.01387787470261697,ready
+Hamilton beach strip (Lake Ontario),Great Blue Heron,spring,beach,949,103,9,2013.0,2026.0,0.10853530031612224,0.0,marginal
+Hamilton beach strip (Lake Ontario),Great Blue Heron,spring,all,4382,641,15,2012.0,2026.0,0.14628023733455042,0.0124804992199688,ready
+Hamilton beach strip (Lake Ontario),Osprey,fall,beach,2466,160,12,2013.0,2026.0,0.064882400648824,0.00625,marginal
+Hamilton beach strip (Lake Ontario),Osprey,fall,all,6489,350,15,2011.0,2026.0,0.05393743257820928,0.005714285714285714,ready
+Hamilton beach strip (Lake Ontario),Osprey,spring,beach,598,17,4,2020.0,2026.0,0.028428093645484948,0.0,too thin
+Hamilton beach strip (Lake Ontario),Osprey,spring,all,3293,56,10,2017.0,2026.0,0.01700576981475858,0.0,too thin
+Hamilton beach strip (Lake Ontario),Red-winged Blackbird,fall,beach,2801,466,15,2012.0,2026.0,0.16636915387361656,0.032188841201716736,ready
+Hamilton beach strip (Lake Ontario),Red-winged Blackbird,fall,all,6625,1442,16,2011.0,2026.0,0.21766037735849056,0.05062413314840499,ready
+Hamilton beach strip (Lake Ontario),Red-winged Blackbird,spring,beach,1079,865,10,2013.0,2026.0,0.8016682113067656,0.09132947976878612,ready
+Hamilton beach strip (Lake Ontario),Red-winged Blackbird,spring,all,4382,2849,15,2012.0,2026.0,0.6501597444089456,0.10600210600210601,ready
+Hamilton beach strip (Lake Ontario),Northern Mockingbird,fall,beach,836,24,5,2013.0,2022.0,0.028708133971291867,0.0,too thin
+Hamilton beach strip (Lake Ontario),Northern Mockingbird,fall,all,6625,225,16,2011.0,2026.0,0.033962264150943396,0.0044444444444444444,ready
+Hamilton beach strip (Lake Ontario),Northern Mockingbird,spring,beach,913,69,8,2013.0,2026.0,0.0755750273822563,0.043478260869565216,too thin
+Hamilton beach strip (Lake Ontario),Northern Mockingbird,spring,all,4382,308,15,2012.0,2026.0,0.07028753993610223,0.01948051948051948,ready
+Hamilton beach strip (Lake Ontario),Northern Cardinal,fall,beach,2801,502,15,2012.0,2026.0,0.17922170653338093,0.03386454183266932,ready
+Hamilton beach strip (Lake Ontario),Northern Cardinal,fall,all,6592,922,15,2012.0,2026.0,0.13986650485436894,0.03796095444685466,ready
+Hamilton beach strip (Lake Ontario),Northern Cardinal,spring,beach,1079,576,10,2013.0,2026.0,0.5338276181649676,0.026041666666666668,ready
+Hamilton beach strip (Lake Ontario),Northern Cardinal,spring,all,4382,1210,15,2012.0,2026.0,0.2761296211775445,0.03140495867768595,ready
+Hamilton beach strip (Lake Ontario),Blue Jay,fall,beach,2801,489,15,2012.0,2026.0,0.17458050696179936,0.04294478527607362,ready
+Hamilton beach strip (Lake Ontario),Blue Jay,fall,all,6592,767,15,2012.0,2026.0,0.11635315533980582,0.041720990873533245,ready
+Hamilton beach strip (Lake Ontario),Blue Jay,spring,beach,1079,408,10,2013.0,2026.0,0.37812789620018533,0.022058823529411766,ready
+Hamilton beach strip (Lake Ontario),Blue Jay,spring,all,4318,633,14,2013.0,2026.0,0.14659564613246873,0.03475513428120063,ready
+Hamilton beach strip (Lake Ontario),Mourning Dove,fall,beach,2801,846,15,2012.0,2026.0,0.30203498750446267,0.015366430260047281,ready
+Hamilton beach strip (Lake Ontario),Mourning Dove,fall,all,6625,1966,16,2011.0,2026.0,0.2967547169811321,0.023906408952187184,ready
+Hamilton beach strip (Lake Ontario),Mourning Dove,spring,beach,1079,494,10,2013.0,2026.0,0.4578313253012048,0.018218623481781375,ready
+Hamilton beach strip (Lake Ontario),Mourning Dove,spring,all,4382,1266,15,2012.0,2026.0,0.2889091738931995,0.0339652448657188,ready
+Hamilton beach strip (Lake Ontario),European Starling,fall,beach,2801,781,15,2012.0,2026.0,0.2788289896465548,0.07554417413572344,ready
+Hamilton beach strip (Lake Ontario),European Starling,fall,all,6625,2366,16,2011.0,2026.0,0.3571320754716981,0.08157227387996618,ready
+Hamilton beach strip (Lake Ontario),European Starling,spring,beach,1079,605,10,2013.0,2026.0,0.5607043558850788,0.07768595041322314,ready
+Hamilton beach strip (Lake Ontario),European Starling,spring,all,4382,1984,15,2012.0,2026.0,0.45276129621177547,0.08921370967741936,ready
+Rondeau (Lake Erie),Sanderling,fall,beach,185,74,5,2020.0,2026.0,0.4,0.013513513513513514,too thin
+Rondeau (Lake Erie),Sanderling,fall,all,3350,421,13,2014.0,2026.0,0.12567164179104479,0.004750593824228029,ready
+Rondeau (Lake Erie),Sanderling,spring,beach,258,27,4,2023.0,2026.0,0.10465116279069768,0.0,too thin
+Rondeau (Lake Erie),Sanderling,spring,all,16382,166,12,2015.0,2026.0,0.010133072884873641,0.006024096385542169,marginal
+Rondeau (Lake Erie),Dunlin,fall,beach,150,16,4,2020.0,2026.0,0.10666666666666667,0.0,too thin
+Rondeau (Lake Erie),Dunlin,fall,all,2900,123,10,2015.0,2026.0,0.042413793103448276,0.0,marginal
+Rondeau (Lake Erie),Dunlin,spring,beach,298,36,5,2022.0,2026.0,0.12080536912751678,0.0,too thin
+Rondeau (Lake Erie),Dunlin,spring,all,16859,908,15,2010.0,2026.0,0.05385847321905214,0.011013215859030838,ready
+Rondeau (Lake Erie),Laughing Gull,fall,beach,0,0,0,,,,,too thin
+Rondeau (Lake Erie),Laughing Gull,fall,all,0,0,0,,,,,too thin
+Rondeau (Lake Erie),Laughing Gull,spring,beach,0,0,0,,,,,too thin
+Rondeau (Lake Erie),Laughing Gull,spring,all,3066,9,2,2019.0,2022.0,0.0029354207436399216,0.0,too thin
+Rondeau (Lake Erie),Brown Pelican,fall,beach,0,0,0,,,,,too thin
+Rondeau (Lake Erie),Brown Pelican,fall,all,0,0,0,,,,,too thin
+Rondeau (Lake Erie),Brown Pelican,spring,beach,0,0,0,,,,,too thin
+Rondeau (Lake Erie),Brown Pelican,spring,all,0,0,0,,,,,too thin
+Rondeau (Lake Erie),Royal Tern,fall,beach,0,0,0,,,,,too thin
+Rondeau (Lake Erie),Royal Tern,fall,all,0,0,0,,,,,too thin
+Rondeau (Lake Erie),Royal Tern,spring,beach,0,0,0,,,,,too thin
+Rondeau (Lake Erie),Royal Tern,spring,all,0,0,0,,,,,too thin
+Rondeau (Lake Erie),Black Skimmer,fall,beach,0,0,0,,,,,too thin
+Rondeau (Lake Erie),Black Skimmer,fall,all,0,0,0,,,,,too thin
+Rondeau (Lake Erie),Black Skimmer,spring,beach,0,0,0,,,,,too thin
+Rondeau (Lake Erie),Black Skimmer,spring,all,0,0,0,,,,,too thin
+Rondeau (Lake Erie),Double-crested Cormorant,fall,beach,185,130,5,2020.0,2026.0,0.7027027027027027,0.007692307692307693,too thin
+Rondeau (Lake Erie),Double-crested Cormorant,fall,all,3382,1516,14,2013.0,2026.0,0.4482554701360142,0.03825857519788918,ready
+Rondeau (Lake Erie),Double-crested Cormorant,spring,beach,298,111,5,2022.0,2026.0,0.3724832214765101,0.009009009009009009,too thin
+Rondeau (Lake Erie),Double-crested Cormorant,spring,all,17286,3653,18,2009.0,2026.0,0.21132708550271898,0.035313441007391186,ready
+Rondeau (Lake Erie),Great Blue Heron,fall,beach,153,39,4,2020.0,2024.0,0.2549019607843137,0.0,too thin
+Rondeau (Lake Erie),Great Blue Heron,fall,all,3382,948,14,2013.0,2026.0,0.280307510348906,0.002109704641350211,ready
+Rondeau (Lake Erie),Great Blue Heron,spring,beach,60,3,1,2023.0,2023.0,0.05,0.0,too thin
+Rondeau (Lake Erie),Great Blue Heron,spring,all,17286,1311,18,2009.0,2026.0,0.07584172162443596,0.013729977116704805,ready
+Rondeau (Lake Erie),Osprey,fall,beach,38,3,1,2024.0,2024.0,0.07894736842105263,0.0,too thin
+Rondeau (Lake Erie),Osprey,fall,all,3082,334,11,2013.0,2026.0,0.10837118754055808,0.0029940119760479044,ready
+Rondeau (Lake Erie),Osprey,spring,beach,0,0,0,,,,,too thin
+Rondeau (Lake Erie),Osprey,spring,all,16653,530,13,2014.0,2026.0,0.03182609739986789,0.011320754716981131,ready
+Rondeau (Lake Erie),Red-winged Blackbird,fall,beach,185,65,5,2020.0,2026.0,0.35135135135135137,0.0,too thin
+Rondeau (Lake Erie),Red-winged Blackbird,fall,all,3382,1552,14,2013.0,2026.0,0.45890005913660553,0.06572164948453608,ready
+Rondeau (Lake Erie),Red-winged Blackbird,spring,beach,298,203,5,2022.0,2026.0,0.6812080536912751,0.059113300492610835,too thin
+Rondeau (Lake Erie),Red-winged Blackbird,spring,all,17318,12590,19,2008.0,2026.0,0.7269892597297609,0.10270055599682287,ready
+Rondeau (Lake Erie),Northern Mockingbird,fall,beach,0,0,0,,,,,too thin
+Rondeau (Lake Erie),Northern Mockingbird,fall,all,371,5,1,2024.0,2024.0,0.013477088948787063,0.0,too thin
+Rondeau (Lake Erie),Northern Mockingbird,spring,beach,0,0,0,,,,,too thin
+Rondeau (Lake Erie),Northern Mockingbird,spring,all,14943,118,11,2009.0,2026.0,0.007896674027972964,0.00847457627118644,marginal
+Rondeau (Lake Erie),Northern Cardinal,fall,beach,151,16,4,2022.0,2026.0,0.10596026490066225,0.0,too thin
+Rondeau (Lake Erie),Northern Cardinal,fall,all,3382,1433,14,2013.0,2026.0,0.4237137788290952,0.004884856943475227,ready
+Rondeau (Lake Erie),Northern Cardinal,spring,beach,298,56,5,2022.0,2026.0,0.18791946308724833,0.0,too thin
+Rondeau (Lake Erie),Northern Cardinal,spring,all,17318,8896,19,2008.0,2026.0,0.5136851830465412,0.025629496402877698,ready
+Rondeau (Lake Erie),Blue Jay,fall,beach,185,54,5,2020.0,2026.0,0.2918918918918919,0.0,too thin
+Rondeau (Lake Erie),Blue Jay,fall,all,3382,1785,14,2013.0,2026.0,0.5277942046126552,0.020168067226890758,ready
+Rondeau (Lake Erie),Blue Jay,spring,beach,298,68,5,2022.0,2026.0,0.22818791946308725,0.0,too thin
+Rondeau (Lake Erie),Blue Jay,spring,all,17318,7054,19,2008.0,2026.0,0.4073218616468414,0.036574992911823076,ready
+Rondeau (Lake Erie),Mourning Dove,fall,beach,185,41,5,2020.0,2026.0,0.22162162162162163,0.0,too thin
+Rondeau (Lake Erie),Mourning Dove,fall,all,3382,1569,14,2013.0,2026.0,0.46392667060910703,0.018483110261312937,ready
+Rondeau (Lake Erie),Mourning Dove,spring,beach,298,120,5,2022.0,2026.0,0.40268456375838924,0.016666666666666666,too thin
+Rondeau (Lake Erie),Mourning Dove,spring,all,17318,8512,19,2008.0,2026.0,0.49151172190784154,0.03547932330827068,ready
+Rondeau (Lake Erie),European Starling,fall,beach,185,71,5,2020.0,2026.0,0.3837837837837838,0.028169014084507043,too thin
+Rondeau (Lake Erie),European Starling,fall,all,3382,1369,14,2013.0,2026.0,0.4047900650502661,0.08254200146092038,ready
+Rondeau (Lake Erie),European Starling,spring,beach,298,60,5,2022.0,2026.0,0.20134228187919462,0.016666666666666666,too thin
+Rondeau (Lake Erie),European Starling,spring,all,17286,4532,18,2009.0,2026.0,0.2621774846696749,0.07502206531332745,ready

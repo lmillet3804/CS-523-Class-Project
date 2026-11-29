@@ -1,0 +1,12 @@
+source,naive_N1_abs_diff,pipeline_abs_diff,pipeline_closer,direction_agrees,intervals_overlap
+"CBC Trend Viewer, Alabama stratum (2013-2023)",2.3669139254978515,0.19812228476471772,True,True,True
+"CBC Trend Viewer, BCR 27 (2013-2023)",1.2917691874652517,1.2732670227973175,True,True,True
+Dauphin Island CBC,1.0563558780209457,0.35647410300413374,True,True,True
+"NatureCounts State of Canada's Birds (Canada, breeding, 1970-2022)",1.0941924109812833,0.06531361456514956,True,True,True
+"NatureCounts State of Canada's Birds (Canada, breeding, 2012-2022)",2.4283924109812833,1.2688863854348504,True,False,True
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Alabama, breeding (June), 1966-2022)",1.5816075890187167,2.7411136145651493,False,True,True
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Alabama, breeding (June), 1993-2022)",2.4216075890187163,3.581113614565149,False,True,True
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Ontario, breeding (June), 1966-2022)",0.6283924109812833,0.5311136145651496,True,True,True
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Ontario, breeding (June), 1993-2022)",0.32839241098128336,0.8311136145651495,False,True,True
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Southeastern Coastal Plain (BCR 27), breeding (June), 1966-2022)",0.9716075890187168,2.1311136145651495,False,True,True
+"USGS North American Breeding Bird Survey 1966-2022 analysis (Southeastern Coastal Plain (BCR 27), breeding (June), 1993-2022)",1.3516075890187167,2.5111136145651494,False,True,True
