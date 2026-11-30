@@ -17,6 +17,7 @@ local-data/
 !/results/**/
 !/results/rq*
 !/results/summary/**
+!/results/figures/**
 !/results/*/stage*.csv
 !/results/*/stage*.json
 /results/*/stage2_index_draws.csv
