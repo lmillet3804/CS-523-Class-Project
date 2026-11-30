@@ -1,0 +1,3 @@
+step,label,rows,pct_per_year,pct_median,ci_lo,ci_hi,share_negative,n_draws,point_is_median,failed_draws
+N0,"all records, total count",5084,6.475660287763676,7.179464540153713,1.755789958438695,13.611273545737557,0.0,200,False,0
+N1,mean per complete checklist,18291,-8.671043128455704,-8.389388448455056,-12.138962275858521,-3.4097734548385312,1.0,200,False,0
