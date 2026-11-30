@@ -29,7 +29,7 @@ Run `dauphin_dataset.ipynb` first, then `analysis.ipynb`.
 
 ## Species trend pipeline (`src/`)
 
-Winter relative-abundance trends on Dauphin Island for 14 species, following the design doc (built on Sanderling, *Calidris alba*, which stays the default). One shared engine (`src/trend_pipeline.py`) runs any species from a short profile in `src/species_profiles.py`. Running a new species means adding a profile, not new code. Why each species and setting was chosen: `src/species_decisions.md`.
+Winter relative-abundance trends on Dauphin Island for 14 species, following the design doc (built on Sanderling, *Calidris alba*, which stays the default). One shared engine (`src/trend_pipeline.py`) runs any species from a short profile in `src/species_profiles.py`. Running a new species means adding a profile, not new code. Why these species were chosen: `docs/species_selection.md`; why each setting: `src/species_decisions.md`.
 
 Run `python src/extract_cbc_circle.py <Audubon CBC data request zip>` first (or set `CBC_RAW_ZIP`). It checks the Dauphin Island Christmas Bird Count records (circle ALDI) and writes `data/cbc_dauphin_island_species.csv` (every candidate species) and `data/cbc_dates.csv`.
 
