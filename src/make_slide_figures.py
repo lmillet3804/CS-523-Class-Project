@@ -189,9 +189,16 @@ LADDER_LABEL = {
 }
 
 
-def fig_ladder():
-    d = pd.read_csv(RES / "sanderling" / "stage3_step_summary.csv")
+def fig_ladder(season=None):
+    """Winter ladder from notebook 03; another season from src/season_ladder.py (stage3_<season>_step_*)."""
+    name = "stage3_step_summary.csv" if season is None else f"stage3_{season}_step_summary.csv"
+    if not (RES / "sanderling" / name).exists():
+        print(f"skip {season} ladder: run src/season_ladder.py --season {season} first")
+        return
+    d = pd.read_csv(RES / "sanderling" / name)
     d["label"] = d.step.map(LADDER_LABEL)
+    if season:
+        d.loc[d.step == "M3", "label"] = f"+ day of {season}, zone"
     d["color"] = [NAIVE if s == "N0" else CLEAN if s.startswith("N") else MODEL for s in d.step]
     fig, ax = plt.subplots(figsize=(7.2, 4.6))
     y = np.arange(len(d))
@@ -205,15 +212,15 @@ def fig_ladder():
     ax.invert_yaxis()
     ax.axhspan(-0.5, 0.5, color="#F2F2F2", zorder=0)
     ax.axhspan(4.5, 10.5, color="#EEF4FC", zorder=0)
-    ax.set_xlabel("Sanderling trend, % per year (95% interval)")
-    ax.set_xlim(-16, 12)
+    ax.set_xlabel(f"Sanderling {season + ' ' if season else ''}trend, % per year (95% interval)")
+    ax.set_xlim(-16, 12) if season is None else ax.set_xlim(min(-16, d.ci_lo.min() - 1), max(12, d.ci_hi.max() + 4))
     ax.grid(axis="y", visible=False)
     ax.legend(handles=[
         Line2D([], [], marker="o", ls="", color=NAIVE, ms=10, label="Naive"),
         Line2D([], [], marker="o", ls="", color=CLEAN, ms=10, label="Data cleaning"),
         Line2D([], [], marker="o", ls="", color=MODEL, ms=10, label="Model terms"),
     ], loc="lower right", frameon=False)
-    save(fig, "sanderling_ladder.png")
+    save(fig, "sanderling_ladder.png" if season is None else f"sanderling_ladder_{season}.png")
 
 
 # 5. Yearly index with the CBC overlaid (Sanderling, Dunlin) -----------------------------
@@ -345,6 +352,7 @@ if __name__ == "__main__":
     fig_naive_trap_spring()
     fig_funnel()
     fig_ladder()
+    fig_ladder("spring")
     fig_index_cbc()
     fig_forest()
     d = fig_slope()
