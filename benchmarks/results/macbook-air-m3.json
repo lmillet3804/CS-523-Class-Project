@@ -1,0 +1,1585 @@
+{
+  "started_at": "2026-12-01T09:39:32",
+  "commit": "13c5d14",
+  "machine": {
+    "host": "Coles-MacBook-Air.local",
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.14.10",
+    "logical_cpus": 8,
+    "physical_cpus": 8,
+    "ram_gib": 16.0,
+    "cpu": "Apple M3",
+    "performance_cores": "4",
+    "efficiency_cores": "4",
+    "power": "Now drawing from 'AC Power'",
+    "packages": {
+      "duckdb": "2.0.0",
+      "pandas": "3.1.1",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "statsmodels": "0.15.0",
+      "pyarrow": "26.0.1",
+      "dask": "2026.8.0",
+      "distributed": "2026.8.0",
+      "nbclient": "0.11.0",
+      "nbconvert": "7.17.2",
+      "ipykernel": "7.4.0",
+      "psutil": "7.2.2"
+    }
+  },
+  "workers": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "spring_jobs": [
+    1,
+    8
+  ],
+  "stages": [
+    {
+      "stage": "cbc_extract",
+      "command": "src/extract_cbc_circle.py",
+      "started_at": "2026-12-01T09:39:32",
+      "wall_seconds": 14.48,
+      "exit_code": 0,
+      "peak_rss_mib": 110.8,
+      "max_processes": 1
+    },
+    {
+      "stage": "db_build",
+      "command": "-m jupyter nbconvert --to notebook --execute src/01_build_database.ipynb --output-dir benchmarks/executed --ExecutePreprocessor.timeout=-1 --ExecutePreprocessor.kernel_name=python3",
+      "started_at": "2026-12-01T09:39:46",
+      "wall_seconds": 4.95,
+      "exit_code": 0,
+      "peak_rss_mib": 986.5,
+      "max_processes": 2
+    },
+    {
+      "stage": "ontario_presquile",
+      "command": "-c import os, sys; sys.path.insert(0, 'src'); import ontario_process as on; s = next(x for x in (*on.SITES, on.ONTARIO_ISS) if x.name == 'presquile'); print(on.build_site(s, os.environ['ON_SRC_DB'], os.environ['ON_SED_FILE'], rebuild=True))",
+      "started_at": "2026-12-01T09:39:51",
+      "wall_seconds": 2.16,
+      "exit_code": 0,
+      "peak_rss_mib": 809.1,
+      "max_processes": 1
+    },
+    {
+      "stage": "ontario_hamilton_beach",
+      "command": "-c import os, sys; sys.path.insert(0, 'src'); import ontario_process as on; s = next(x for x in (*on.SITES, on.ONTARIO_ISS) if x.name == 'hamilton_beach'); print(on.build_site(s, os.environ['ON_SRC_DB'], os.environ['ON_SED_FILE'], rebuild=True))",
+      "started_at": "2026-12-01T09:39:54",
+      "wall_seconds": 1.68,
+      "exit_code": 0,
+      "peak_rss_mib": 1241.2,
+      "max_processes": 1
+    },
+    {
+      "stage": "ontario_rondeau",
+      "command": "-c import os, sys; sys.path.insert(0, 'src'); import ontario_process as on; s = next(x for x in (*on.SITES, on.ONTARIO_ISS) if x.name == 'rondeau'); print(on.build_site(s, os.environ['ON_SRC_DB'], os.environ['ON_SED_FILE'], rebuild=True))",
+      "started_at": "2026-12-01T09:39:55",
+      "wall_seconds": 1.62,
+      "exit_code": 0,
+      "peak_rss_mib": 1056.0,
+      "max_processes": 1
+    },
+    {
+      "stage": "ontario_ontario_iss",
+      "command": "-c import os, sys; sys.path.insert(0, 'src'); import ontario_process as on; s = next(x for x in (*on.SITES, on.ONTARIO_ISS) if x.name == 'ontario_iss'); print(on.build_site(s, os.environ['ON_SRC_DB'], os.environ['ON_SED_FILE'], rebuild=True))",
+      "started_at": "2026-12-01T09:39:57",
+      "wall_seconds": 1.3,
+      "exit_code": 0,
+      "peak_rss_mib": 629.1,
+      "max_processes": 1
+    },
+    {
+      "stage": "readiness",
+      "command": "-m jupyter nbconvert --to notebook --execute src/species_readiness.ipynb --output-dir benchmarks/executed --ExecutePreprocessor.timeout=-1 --ExecutePreprocessor.kernel_name=python3",
+      "started_at": "2026-12-01T09:39:58",
+      "wall_seconds": 5.92,
+      "exit_code": 0,
+      "peak_rss_mib": 394.1,
+      "max_processes": 2
+    },
+    {
+      "stage": "dask_8",
+      "command": "src/run_species.py --all --jobs 8 --run-log benchmarks/executed/dask_8_workers.json",
+      "started_at": "2026-12-01T09:40:04",
+      "wall_seconds": 1368.08,
+      "exit_code": 0,
+      "peak_rss_mib": 4442.7,
+      "max_processes": 34,
+      "dask": {
+        "elapsed_seconds": 1367.5950500419713,
+        "workers": 8,
+        "notebooks": [
+          {
+            "species": "sanderling",
+            "notebook": "02",
+            "seconds": 79.44,
+            "status": "ok"
+          },
+          {
+            "species": "sanderling",
+            "notebook": "03",
+            "seconds": 310.92,
+            "status": "ok"
+          },
+          {
+            "species": "sanderling",
+            "notebook": "04",
+            "seconds": 3.88,
+            "status": "ok"
+          },
+          {
+            "species": "sanderling",
+            "notebook": "05",
+            "seconds": 971.59,
+            "status": "ok"
+          },
+          {
+            "species": "dunlin",
+            "notebook": "02",
+            "seconds": 80.14,
+            "status": "ok"
+          },
+          {
+            "species": "dunlin",
+            "notebook": "03",
+            "seconds": 309.75,
+            "status": "ok"
+          },
+          {
+            "species": "dunlin",
+            "notebook": "04",
+            "seconds": 3.93,
+            "status": "ok"
+          },
+          {
+            "species": "dunlin",
+            "notebook": "05",
+            "seconds": 955.02,
+            "status": "ok"
+          },
+          {
+            "species": "laughing_gull",
+            "notebook": "02",
+            "seconds": 81.47,
+            "status": "ok"
+          },
+          {
+            "species": "laughing_gull",
+            "notebook": "03",
+            "seconds": 312.72,
+            "status": "ok"
+          },
+          {
+            "species": "laughing_gull",
+            "notebook": "04",
+            "seconds": 4.32,
+            "status": "ok"
+          },
+          {
+            "species": "laughing_gull",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "brown_pelican",
+            "notebook": "02",
+            "seconds": 78.95,
+            "status": "ok"
+          },
+          {
+            "species": "brown_pelican",
+            "notebook": "03",
+            "seconds": 302.19,
+            "status": "ok"
+          },
+          {
+            "species": "brown_pelican",
+            "notebook": "04",
+            "seconds": 3.71,
+            "status": "ok"
+          },
+          {
+            "species": "brown_pelican",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "royal_tern",
+            "notebook": "02",
+            "seconds": 78.99,
+            "status": "ok"
+          },
+          {
+            "species": "royal_tern",
+            "notebook": "03",
+            "seconds": 292.79,
+            "status": "ok"
+          },
+          {
+            "species": "royal_tern",
+            "notebook": "04",
+            "seconds": 3.63,
+            "status": "ok"
+          },
+          {
+            "species": "royal_tern",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "double_crested_cormorant",
+            "notebook": "02",
+            "seconds": 104.37,
+            "status": "ok"
+          },
+          {
+            "species": "double_crested_cormorant",
+            "notebook": "03",
+            "seconds": 427.57,
+            "status": "ok"
+          },
+          {
+            "species": "double_crested_cormorant",
+            "notebook": "04",
+            "seconds": 4.0,
+            "status": "ok"
+          },
+          {
+            "species": "double_crested_cormorant",
+            "notebook": "05",
+            "seconds": 643.32,
+            "status": "ok"
+          },
+          {
+            "species": "great_blue_heron",
+            "notebook": "02",
+            "seconds": 89.52,
+            "status": "ok"
+          },
+          {
+            "species": "great_blue_heron",
+            "notebook": "03",
+            "seconds": 313.9,
+            "status": "ok"
+          },
+          {
+            "species": "great_blue_heron",
+            "notebook": "04",
+            "seconds": 3.18,
+            "status": "ok"
+          },
+          {
+            "species": "great_blue_heron",
+            "notebook": "05",
+            "seconds": 560.63,
+            "status": "ok"
+          },
+          {
+            "species": "osprey",
+            "notebook": "02",
+            "seconds": 84.68,
+            "status": "ok"
+          },
+          {
+            "species": "osprey",
+            "notebook": "03",
+            "seconds": 289.94,
+            "status": "ok"
+          },
+          {
+            "species": "osprey",
+            "notebook": "04",
+            "seconds": 2.86,
+            "status": "ok"
+          },
+          {
+            "species": "osprey",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "red_winged_blackbird",
+            "notebook": "02",
+            "seconds": 60.23,
+            "status": "ok"
+          },
+          {
+            "species": "red_winged_blackbird",
+            "notebook": "03",
+            "seconds": 325.43,
+            "status": "ok"
+          },
+          {
+            "species": "red_winged_blackbird",
+            "notebook": "04",
+            "seconds": 2.56,
+            "status": "ok"
+          },
+          {
+            "species": "red_winged_blackbird",
+            "notebook": "05",
+            "seconds": 488.83,
+            "status": "ok"
+          },
+          {
+            "species": "european_starling",
+            "notebook": "02",
+            "seconds": 58.88,
+            "status": "ok"
+          },
+          {
+            "species": "european_starling",
+            "notebook": "03",
+            "seconds": 317.11,
+            "status": "ok"
+          },
+          {
+            "species": "european_starling",
+            "notebook": "04",
+            "seconds": 2.97,
+            "status": "ok"
+          },
+          {
+            "species": "european_starling",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "northern_mockingbird",
+            "notebook": "02",
+            "seconds": 45.74,
+            "status": "ok"
+          },
+          {
+            "species": "northern_mockingbird",
+            "notebook": "03",
+            "seconds": 248.19,
+            "status": "ok"
+          },
+          {
+            "species": "northern_mockingbird",
+            "notebook": "04",
+            "seconds": 3.24,
+            "status": "ok"
+          },
+          {
+            "species": "northern_mockingbird",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "northern_cardinal",
+            "notebook": "02",
+            "seconds": 42.82,
+            "status": "ok"
+          },
+          {
+            "species": "northern_cardinal",
+            "notebook": "03",
+            "seconds": 249.1,
+            "status": "ok"
+          },
+          {
+            "species": "northern_cardinal",
+            "notebook": "04",
+            "seconds": 2.9,
+            "status": "ok"
+          },
+          {
+            "species": "northern_cardinal",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "blue_jay",
+            "notebook": "02",
+            "seconds": 51.37,
+            "status": "ok"
+          },
+          {
+            "species": "blue_jay",
+            "notebook": "03",
+            "seconds": 290.69,
+            "status": "ok"
+          },
+          {
+            "species": "blue_jay",
+            "notebook": "04",
+            "seconds": 2.98,
+            "status": "ok"
+          },
+          {
+            "species": "blue_jay",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "mourning_dove",
+            "notebook": "02",
+            "seconds": 49.72,
+            "status": "ok"
+          },
+          {
+            "species": "mourning_dove",
+            "notebook": "03",
+            "seconds": 294.96,
+            "status": "ok"
+          },
+          {
+            "species": "mourning_dove",
+            "notebook": "04",
+            "seconds": 3.14,
+            "status": "ok"
+          },
+          {
+            "species": "mourning_dove",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "dask_4",
+      "command": "src/run_species.py --all --jobs 4 --run-log benchmarks/executed/dask_4_workers.json --results-dir results/bench-4-workers",
+      "started_at": "2026-12-01T10:02:52",
+      "wall_seconds": 1879.31,
+      "exit_code": 0,
+      "peak_rss_mib": 3772.9,
+      "max_processes": 10,
+      "dask": {
+        "elapsed_seconds": 1878.7560189579963,
+        "workers": 4,
+        "notebooks": [
+          {
+            "species": "sanderling",
+            "notebook": "02",
+            "seconds": 33.03,
+            "status": "ok"
+          },
+          {
+            "species": "sanderling",
+            "notebook": "03",
+            "seconds": 245.31,
+            "status": "ok"
+          },
+          {
+            "species": "sanderling",
+            "notebook": "04",
+            "seconds": 3.18,
+            "status": "ok"
+          },
+          {
+            "species": "sanderling",
+            "notebook": "05",
+            "seconds": 940.61,
+            "status": "ok"
+          },
+          {
+            "species": "dunlin",
+            "notebook": "02",
+            "seconds": 32.2,
+            "status": "ok"
+          },
+          {
+            "species": "dunlin",
+            "notebook": "03",
+            "seconds": 246.39,
+            "status": "ok"
+          },
+          {
+            "species": "dunlin",
+            "notebook": "04",
+            "seconds": 3.15,
+            "status": "ok"
+          },
+          {
+            "species": "dunlin",
+            "notebook": "05",
+            "seconds": 925.04,
+            "status": "ok"
+          },
+          {
+            "species": "laughing_gull",
+            "notebook": "02",
+            "seconds": 34.19,
+            "status": "ok"
+          },
+          {
+            "species": "laughing_gull",
+            "notebook": "03",
+            "seconds": 241.73,
+            "status": "ok"
+          },
+          {
+            "species": "laughing_gull",
+            "notebook": "04",
+            "seconds": 2.85,
+            "status": "ok"
+          },
+          {
+            "species": "laughing_gull",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "brown_pelican",
+            "notebook": "02",
+            "seconds": 33.0,
+            "status": "ok"
+          },
+          {
+            "species": "brown_pelican",
+            "notebook": "03",
+            "seconds": 237.04,
+            "status": "ok"
+          },
+          {
+            "species": "brown_pelican",
+            "notebook": "04",
+            "seconds": 3.26,
+            "status": "ok"
+          },
+          {
+            "species": "brown_pelican",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "royal_tern",
+            "notebook": "02",
+            "seconds": 38.64,
+            "status": "ok"
+          },
+          {
+            "species": "royal_tern",
+            "notebook": "03",
+            "seconds": 245.98,
+            "status": "ok"
+          },
+          {
+            "species": "royal_tern",
+            "notebook": "04",
+            "seconds": 2.98,
+            "status": "ok"
+          },
+          {
+            "species": "royal_tern",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "double_crested_cormorant",
+            "notebook": "02",
+            "seconds": 53.6,
+            "status": "ok"
+          },
+          {
+            "species": "double_crested_cormorant",
+            "notebook": "03",
+            "seconds": 325.65,
+            "status": "ok"
+          },
+          {
+            "species": "double_crested_cormorant",
+            "notebook": "04",
+            "seconds": 3.3,
+            "status": "ok"
+          },
+          {
+            "species": "double_crested_cormorant",
+            "notebook": "05",
+            "seconds": 558.62,
+            "status": "ok"
+          },
+          {
+            "species": "great_blue_heron",
+            "notebook": "02",
+            "seconds": 46.04,
+            "status": "ok"
+          },
+          {
+            "species": "great_blue_heron",
+            "notebook": "03",
+            "seconds": 248.67,
+            "status": "ok"
+          },
+          {
+            "species": "great_blue_heron",
+            "notebook": "04",
+            "seconds": 2.71,
+            "status": "ok"
+          },
+          {
+            "species": "great_blue_heron",
+            "notebook": "05",
+            "seconds": 373.34,
+            "status": "ok"
+          },
+          {
+            "species": "osprey",
+            "notebook": "02",
+            "seconds": 40.81,
+            "status": "ok"
+          },
+          {
+            "species": "osprey",
+            "notebook": "03",
+            "seconds": 233.95,
+            "status": "ok"
+          },
+          {
+            "species": "osprey",
+            "notebook": "04",
+            "seconds": 2.91,
+            "status": "ok"
+          },
+          {
+            "species": "osprey",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "red_winged_blackbird",
+            "notebook": "02",
+            "seconds": 45.98,
+            "status": "ok"
+          },
+          {
+            "species": "red_winged_blackbird",
+            "notebook": "03",
+            "seconds": 247.16,
+            "status": "ok"
+          },
+          {
+            "species": "red_winged_blackbird",
+            "notebook": "04",
+            "seconds": 2.83,
+            "status": "ok"
+          },
+          {
+            "species": "red_winged_blackbird",
+            "notebook": "05",
+            "seconds": 495.56,
+            "status": "ok"
+          },
+          {
+            "species": "european_starling",
+            "notebook": "02",
+            "seconds": 44.88,
+            "status": "ok"
+          },
+          {
+            "species": "european_starling",
+            "notebook": "03",
+            "seconds": 242.85,
+            "status": "ok"
+          },
+          {
+            "species": "european_starling",
+            "notebook": "04",
+            "seconds": 2.52,
+            "status": "ok"
+          },
+          {
+            "species": "european_starling",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "northern_mockingbird",
+            "notebook": "02",
+            "seconds": 38.96,
+            "status": "ok"
+          },
+          {
+            "species": "northern_mockingbird",
+            "notebook": "03",
+            "seconds": 216.17,
+            "status": "ok"
+          },
+          {
+            "species": "northern_mockingbird",
+            "notebook": "04",
+            "seconds": 2.57,
+            "status": "ok"
+          },
+          {
+            "species": "northern_mockingbird",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "northern_cardinal",
+            "notebook": "02",
+            "seconds": 37.71,
+            "status": "ok"
+          },
+          {
+            "species": "northern_cardinal",
+            "notebook": "03",
+            "seconds": 191.17,
+            "status": "ok"
+          },
+          {
+            "species": "northern_cardinal",
+            "notebook": "04",
+            "seconds": 2.03,
+            "status": "ok"
+          },
+          {
+            "species": "northern_cardinal",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "blue_jay",
+            "notebook": "02",
+            "seconds": 38.08,
+            "status": "ok"
+          },
+          {
+            "species": "blue_jay",
+            "notebook": "03",
+            "seconds": 217.19,
+            "status": "ok"
+          },
+          {
+            "species": "blue_jay",
+            "notebook": "04",
+            "seconds": 2.59,
+            "status": "ok"
+          },
+          {
+            "species": "blue_jay",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "mourning_dove",
+            "notebook": "02",
+            "seconds": 38.38,
+            "status": "ok"
+          },
+          {
+            "species": "mourning_dove",
+            "notebook": "03",
+            "seconds": 219.11,
+            "status": "ok"
+          },
+          {
+            "species": "mourning_dove",
+            "notebook": "04",
+            "seconds": 2.24,
+            "status": "ok"
+          },
+          {
+            "species": "mourning_dove",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "dask_2",
+      "command": "src/run_species.py --all --jobs 2 --run-log benchmarks/executed/dask_2_workers.json --results-dir results/bench-2-workers",
+      "started_at": "2026-12-01T10:34:12",
+      "wall_seconds": 2464.22,
+      "exit_code": 0,
+      "peak_rss_mib": 2122.6,
+      "max_processes": 6,
+      "dask": {
+        "elapsed_seconds": 2463.713161499996,
+        "workers": 2,
+        "notebooks": [
+          {
+            "species": "sanderling",
+            "notebook": "02",
+            "seconds": 23.43,
+            "status": "ok"
+          },
+          {
+            "species": "sanderling",
+            "notebook": "03",
+            "seconds": 162.0,
+            "status": "ok"
+          },
+          {
+            "species": "sanderling",
+            "notebook": "04",
+            "seconds": 2.23,
+            "status": "ok"
+          },
+          {
+            "species": "sanderling",
+            "notebook": "05",
+            "seconds": 621.14,
+            "status": "ok"
+          },
+          {
+            "species": "dunlin",
+            "notebook": "02",
+            "seconds": 23.43,
+            "status": "ok"
+          },
+          {
+            "species": "dunlin",
+            "notebook": "03",
+            "seconds": 163.13,
+            "status": "ok"
+          },
+          {
+            "species": "dunlin",
+            "notebook": "04",
+            "seconds": 2.45,
+            "status": "ok"
+          },
+          {
+            "species": "dunlin",
+            "notebook": "05",
+            "seconds": 610.57,
+            "status": "ok"
+          },
+          {
+            "species": "laughing_gull",
+            "notebook": "02",
+            "seconds": 26.16,
+            "status": "ok"
+          },
+          {
+            "species": "laughing_gull",
+            "notebook": "03",
+            "seconds": 164.22,
+            "status": "ok"
+          },
+          {
+            "species": "laughing_gull",
+            "notebook": "04",
+            "seconds": 2.01,
+            "status": "ok"
+          },
+          {
+            "species": "laughing_gull",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "brown_pelican",
+            "notebook": "02",
+            "seconds": 24.99,
+            "status": "ok"
+          },
+          {
+            "species": "brown_pelican",
+            "notebook": "03",
+            "seconds": 158.73,
+            "status": "ok"
+          },
+          {
+            "species": "brown_pelican",
+            "notebook": "04",
+            "seconds": 2.01,
+            "status": "ok"
+          },
+          {
+            "species": "brown_pelican",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "royal_tern",
+            "notebook": "02",
+            "seconds": 25.61,
+            "status": "ok"
+          },
+          {
+            "species": "royal_tern",
+            "notebook": "03",
+            "seconds": 159.37,
+            "status": "ok"
+          },
+          {
+            "species": "royal_tern",
+            "notebook": "04",
+            "seconds": 2.01,
+            "status": "ok"
+          },
+          {
+            "species": "royal_tern",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "double_crested_cormorant",
+            "notebook": "02",
+            "seconds": 37.83,
+            "status": "ok"
+          },
+          {
+            "species": "double_crested_cormorant",
+            "notebook": "03",
+            "seconds": 212.93,
+            "status": "ok"
+          },
+          {
+            "species": "double_crested_cormorant",
+            "notebook": "04",
+            "seconds": 2.02,
+            "status": "ok"
+          },
+          {
+            "species": "double_crested_cormorant",
+            "notebook": "05",
+            "seconds": 369.96,
+            "status": "ok"
+          },
+          {
+            "species": "great_blue_heron",
+            "notebook": "02",
+            "seconds": 29.77,
+            "status": "ok"
+          },
+          {
+            "species": "great_blue_heron",
+            "notebook": "03",
+            "seconds": 165.71,
+            "status": "ok"
+          },
+          {
+            "species": "great_blue_heron",
+            "notebook": "04",
+            "seconds": 1.78,
+            "status": "ok"
+          },
+          {
+            "species": "great_blue_heron",
+            "notebook": "05",
+            "seconds": 293.77,
+            "status": "ok"
+          },
+          {
+            "species": "osprey",
+            "notebook": "02",
+            "seconds": 27.79,
+            "status": "ok"
+          },
+          {
+            "species": "osprey",
+            "notebook": "03",
+            "seconds": 150.7,
+            "status": "ok"
+          },
+          {
+            "species": "osprey",
+            "notebook": "04",
+            "seconds": 1.75,
+            "status": "ok"
+          },
+          {
+            "species": "osprey",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "red_winged_blackbird",
+            "notebook": "02",
+            "seconds": 29.89,
+            "status": "ok"
+          },
+          {
+            "species": "red_winged_blackbird",
+            "notebook": "03",
+            "seconds": 156.71,
+            "status": "ok"
+          },
+          {
+            "species": "red_winged_blackbird",
+            "notebook": "04",
+            "seconds": 1.71,
+            "status": "ok"
+          },
+          {
+            "species": "red_winged_blackbird",
+            "notebook": "05",
+            "seconds": 321.16,
+            "status": "ok"
+          },
+          {
+            "species": "european_starling",
+            "notebook": "02",
+            "seconds": 29.22,
+            "status": "ok"
+          },
+          {
+            "species": "european_starling",
+            "notebook": "03",
+            "seconds": 158.73,
+            "status": "ok"
+          },
+          {
+            "species": "european_starling",
+            "notebook": "04",
+            "seconds": 1.74,
+            "status": "ok"
+          },
+          {
+            "species": "european_starling",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "northern_mockingbird",
+            "notebook": "02",
+            "seconds": 24.51,
+            "status": "ok"
+          },
+          {
+            "species": "northern_mockingbird",
+            "notebook": "03",
+            "seconds": 140.08,
+            "status": "ok"
+          },
+          {
+            "species": "northern_mockingbird",
+            "notebook": "04",
+            "seconds": 1.68,
+            "status": "ok"
+          },
+          {
+            "species": "northern_mockingbird",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "northern_cardinal",
+            "notebook": "02",
+            "seconds": 24.76,
+            "status": "ok"
+          },
+          {
+            "species": "northern_cardinal",
+            "notebook": "03",
+            "seconds": 140.76,
+            "status": "ok"
+          },
+          {
+            "species": "northern_cardinal",
+            "notebook": "04",
+            "seconds": 1.77,
+            "status": "ok"
+          },
+          {
+            "species": "northern_cardinal",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "blue_jay",
+            "notebook": "02",
+            "seconds": 24.11,
+            "status": "ok"
+          },
+          {
+            "species": "blue_jay",
+            "notebook": "03",
+            "seconds": 140.85,
+            "status": "ok"
+          },
+          {
+            "species": "blue_jay",
+            "notebook": "04",
+            "seconds": 1.68,
+            "status": "ok"
+          },
+          {
+            "species": "blue_jay",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "mourning_dove",
+            "notebook": "02",
+            "seconds": 22.07,
+            "status": "ok"
+          },
+          {
+            "species": "mourning_dove",
+            "notebook": "03",
+            "seconds": 111.31,
+            "status": "ok"
+          },
+          {
+            "species": "mourning_dove",
+            "notebook": "04",
+            "seconds": 1.54,
+            "status": "ok"
+          },
+          {
+            "species": "mourning_dove",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "dask_1",
+      "command": "src/run_species.py --all --jobs 1 --run-log benchmarks/executed/dask_1_workers.json --results-dir results/bench-1-workers",
+      "started_at": "2026-12-01T11:15:16",
+      "wall_seconds": 4426.78,
+      "exit_code": 0,
+      "peak_rss_mib": 1189.0,
+      "max_processes": 4,
+      "dask": {
+        "elapsed_seconds": 4426.315449790971,
+        "workers": 1,
+        "notebooks": [
+          {
+            "species": "sanderling",
+            "notebook": "02",
+            "seconds": 20.66,
+            "status": "ok"
+          },
+          {
+            "species": "sanderling",
+            "notebook": "03",
+            "seconds": 132.25,
+            "status": "ok"
+          },
+          {
+            "species": "sanderling",
+            "notebook": "04",
+            "seconds": 1.99,
+            "status": "ok"
+          },
+          {
+            "species": "sanderling",
+            "notebook": "05",
+            "seconds": 488.57,
+            "status": "ok"
+          },
+          {
+            "species": "dunlin",
+            "notebook": "02",
+            "seconds": 20.19,
+            "status": "ok"
+          },
+          {
+            "species": "dunlin",
+            "notebook": "03",
+            "seconds": 131.67,
+            "status": "ok"
+          },
+          {
+            "species": "dunlin",
+            "notebook": "04",
+            "seconds": 1.98,
+            "status": "ok"
+          },
+          {
+            "species": "dunlin",
+            "notebook": "05",
+            "seconds": 516.04,
+            "status": "ok"
+          },
+          {
+            "species": "laughing_gull",
+            "notebook": "02",
+            "seconds": 35.82,
+            "status": "ok"
+          },
+          {
+            "species": "laughing_gull",
+            "notebook": "03",
+            "seconds": 217.9,
+            "status": "ok"
+          },
+          {
+            "species": "laughing_gull",
+            "notebook": "04",
+            "seconds": 2.78,
+            "status": "ok"
+          },
+          {
+            "species": "laughing_gull",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "brown_pelican",
+            "notebook": "02",
+            "seconds": 34.15,
+            "status": "ok"
+          },
+          {
+            "species": "brown_pelican",
+            "notebook": "03",
+            "seconds": 213.32,
+            "status": "ok"
+          },
+          {
+            "species": "brown_pelican",
+            "notebook": "04",
+            "seconds": 2.87,
+            "status": "ok"
+          },
+          {
+            "species": "brown_pelican",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "royal_tern",
+            "notebook": "02",
+            "seconds": 33.91,
+            "status": "ok"
+          },
+          {
+            "species": "royal_tern",
+            "notebook": "03",
+            "seconds": 203.83,
+            "status": "ok"
+          },
+          {
+            "species": "royal_tern",
+            "notebook": "04",
+            "seconds": 2.76,
+            "status": "ok"
+          },
+          {
+            "species": "royal_tern",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "double_crested_cormorant",
+            "notebook": "02",
+            "seconds": 51.13,
+            "status": "ok"
+          },
+          {
+            "species": "double_crested_cormorant",
+            "notebook": "03",
+            "seconds": 285.8,
+            "status": "ok"
+          },
+          {
+            "species": "double_crested_cormorant",
+            "notebook": "04",
+            "seconds": 2.81,
+            "status": "ok"
+          },
+          {
+            "species": "double_crested_cormorant",
+            "notebook": "05",
+            "seconds": 414.39,
+            "status": "ok"
+          },
+          {
+            "species": "great_blue_heron",
+            "notebook": "02",
+            "seconds": 23.7,
+            "status": "ok"
+          },
+          {
+            "species": "great_blue_heron",
+            "notebook": "03",
+            "seconds": 125.96,
+            "status": "ok"
+          },
+          {
+            "species": "great_blue_heron",
+            "notebook": "04",
+            "seconds": 1.57,
+            "status": "ok"
+          },
+          {
+            "species": "great_blue_heron",
+            "notebook": "05",
+            "seconds": 230.65,
+            "status": "ok"
+          },
+          {
+            "species": "osprey",
+            "notebook": "02",
+            "seconds": 22.5,
+            "status": "ok"
+          },
+          {
+            "species": "osprey",
+            "notebook": "03",
+            "seconds": 118.53,
+            "status": "ok"
+          },
+          {
+            "species": "osprey",
+            "notebook": "04",
+            "seconds": 1.54,
+            "status": "ok"
+          },
+          {
+            "species": "osprey",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "red_winged_blackbird",
+            "notebook": "02",
+            "seconds": 23.95,
+            "status": "ok"
+          },
+          {
+            "species": "red_winged_blackbird",
+            "notebook": "03",
+            "seconds": 125.71,
+            "status": "ok"
+          },
+          {
+            "species": "red_winged_blackbird",
+            "notebook": "04",
+            "seconds": 1.5,
+            "status": "ok"
+          },
+          {
+            "species": "red_winged_blackbird",
+            "notebook": "05",
+            "seconds": 260.14,
+            "status": "ok"
+          },
+          {
+            "species": "european_starling",
+            "notebook": "02",
+            "seconds": 23.57,
+            "status": "ok"
+          },
+          {
+            "species": "european_starling",
+            "notebook": "03",
+            "seconds": 123.97,
+            "status": "ok"
+          },
+          {
+            "species": "european_starling",
+            "notebook": "04",
+            "seconds": 1.56,
+            "status": "ok"
+          },
+          {
+            "species": "european_starling",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "northern_mockingbird",
+            "notebook": "02",
+            "seconds": 19.99,
+            "status": "ok"
+          },
+          {
+            "species": "northern_mockingbird",
+            "notebook": "03",
+            "seconds": 110.15,
+            "status": "ok"
+          },
+          {
+            "species": "northern_mockingbird",
+            "notebook": "04",
+            "seconds": 1.56,
+            "status": "ok"
+          },
+          {
+            "species": "northern_mockingbird",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "northern_cardinal",
+            "notebook": "02",
+            "seconds": 19.75,
+            "status": "ok"
+          },
+          {
+            "species": "northern_cardinal",
+            "notebook": "03",
+            "seconds": 109.61,
+            "status": "ok"
+          },
+          {
+            "species": "northern_cardinal",
+            "notebook": "04",
+            "seconds": 1.54,
+            "status": "ok"
+          },
+          {
+            "species": "northern_cardinal",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "blue_jay",
+            "notebook": "02",
+            "seconds": 19.55,
+            "status": "ok"
+          },
+          {
+            "species": "blue_jay",
+            "notebook": "03",
+            "seconds": 109.5,
+            "status": "ok"
+          },
+          {
+            "species": "blue_jay",
+            "notebook": "04",
+            "seconds": 1.57,
+            "status": "ok"
+          },
+          {
+            "species": "blue_jay",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          },
+          {
+            "species": "mourning_dove",
+            "notebook": "02",
+            "seconds": 19.98,
+            "status": "ok"
+          },
+          {
+            "species": "mourning_dove",
+            "notebook": "03",
+            "seconds": 111.07,
+            "status": "ok"
+          },
+          {
+            "species": "mourning_dove",
+            "notebook": "04",
+            "seconds": 1.52,
+            "status": "ok"
+          },
+          {
+            "species": "mourning_dove",
+            "notebook": "05",
+            "seconds": 0.0,
+            "status": "skipped (no northern sites)"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "summary",
+      "command": "-m jupyter nbconvert --to notebook --execute src/species_summary.ipynb --output-dir benchmarks/executed --ExecutePreprocessor.timeout=-1 --ExecutePreprocessor.kernel_name=python3",
+      "started_at": "2026-12-01T12:29:03",
+      "wall_seconds": 2.47,
+      "exit_code": 0,
+      "peak_rss_mib": 329.1,
+      "max_processes": 2
+    },
+    {
+      "stage": "spring_naive_1",
+      "command": "src/spring_naive_intervals.py --jobs 1 --out benchmarks/executed/spring_naive_1",
+      "started_at": "2026-12-01T12:29:05",
+      "wall_seconds": 2.7,
+      "exit_code": 0,
+      "peak_rss_mib": 206.5,
+      "max_processes": 1
+    },
+    {
+      "stage": "spring_naive_8",
+      "command": "src/spring_naive_intervals.py --jobs 8 --out benchmarks/executed/spring_naive_8",
+      "started_at": "2026-12-01T12:29:08",
+      "wall_seconds": 1.46,
+      "exit_code": 0,
+      "peak_rss_mib": 1178.6,
+      "max_processes": 10
+    },
+    {
+      "stage": "spring_ladder_1",
+      "command": "src/season_ladder.py --season spring --jobs 1 --out benchmarks/executed/spring_ladder_1",
+      "started_at": "2026-12-01T12:29:09",
+      "wall_seconds": 36.4,
+      "exit_code": 0,
+      "peak_rss_mib": 427.5,
+      "max_processes": 1
+    },
+    {
+      "stage": "spring_ladder_8",
+      "command": "src/season_ladder.py --season spring --jobs 8 --out benchmarks/executed/spring_ladder_8",
+      "started_at": "2026-12-01T12:29:46",
+      "wall_seconds": 10.76,
+      "exit_code": 0,
+      "peak_rss_mib": 2868.4,
+      "max_processes": 10
+    },
+    {
+      "stage": "tests",
+      "command": "-m unittest discover -s tests",
+      "started_at": "2026-12-01T12:29:56",
+      "wall_seconds": 20.93,
+      "exit_code": 0,
+      "peak_rss_mib": 848.2,
+      "max_processes": 10
+    }
+  ],
+  "output_comparison": {
+    "reference": "8 workers (results/)",
+    "runs": {
+      "1 workers": {
+        "identical": 199,
+        "different": [],
+        "missing_in_reference": []
+      },
+      "2 workers": {
+        "identical": 199,
+        "different": [],
+        "missing_in_reference": []
+      },
+      "4 workers": {
+        "identical": 199,
+        "different": [],
+        "missing_in_reference": []
+      }
+    }
+  },
+  "total_wall_seconds": 10245.4
+}

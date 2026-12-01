@@ -28,3 +28,6 @@ local-data/
 
 # Office lock files
 .~lock.*#
+
+# Benchmark run artifacts (executed notebooks, logs); the timing JSON in benchmarks/results/ is shared
+/benchmarks/executed/
