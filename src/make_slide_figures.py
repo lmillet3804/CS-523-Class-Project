@@ -347,6 +347,73 @@ def fig_ontario():
     save(fig, "ontario_comparison.png")
 
 
+# 9. NatureCounts comparison ---------------------------------------------------------
+NC_SHORT = {"PRISM": "Shorebird surveys", "BBS": "Breeding Bird Survey", "CBC": "Christmas Bird Count"}
+
+
+def naturecounts_comparison():
+    """One State of Canada's Birds (NatureCounts) trend per species beside ours.
+
+    Pick order: a recent period (starting 2004 or later, overlapping our 2012-2026), then winter, then a
+    broad region (Canada, North America, Continental) over a single site; single hawkwatch sites are left out.
+    """
+    nc = pd.read_csv(ROOT / "src" / "reference" / "published_trends.csv")
+    nc = nc[nc.source.str.startswith("NatureCounts") & nc.pct_per_year.notna()].copy()
+    nc["start"] = nc.period.str[:4].astype(int)
+    nc["survey"] = nc.notes.str.extract(r"survey=(\w+)", expand=False)
+    nc = nc[nc.survey != "RPI"]
+    nc["recent"] = nc.start >= 2004
+    nc["winter"] = nc.season.str.lower() == "winter"
+    nc["broad"] = nc.region.isin(["Canada", "North America", "Continental"])
+    nc = nc.sort_values(["species", "recent", "winter", "broad", "start"], ascending=[True, False, False, False, False])
+    pick = nc.groupby("species").head(1)[["species", "survey", "region", "season", "period", "pct_per_year", "ci_lo", "ci_hi", "url"]]
+    d = trends[["species", "habitat", "pct_per_year", "ci_lo", "ci_hi", "survives_fdr_5pct"]].merge(
+        pick, on="species", how="left", suffixes=("", "_nc"))
+    has = d.pct_per_year_nc.notna()
+    d["same_direction"] = np.where(has, np.sign(d.pct_per_year) == np.sign(d.pct_per_year_nc), np.nan)
+    d["intervals_overlap"] = np.where(has, (d.ci_lo <= d.ci_hi_nc) & (d.ci_lo_nc <= d.ci_hi), np.nan)
+    d.to_csv(RES / "summary" / "naturecounts_comparison.csv", index=False)
+    return d
+
+
+NC_NAME = {"Double-crested Cormorant": "Cormorant", "Northern Mockingbird": "Mockingbird",
+           "Red-winged Blackbird": "Red-winged Blackbird", "European Starling": "Starling",
+           "Northern Cardinal": "Cardinal"}
+
+
+def fig_naturecounts():
+    """One label per species with two interval rows: ours (blue) above NatureCounts (black), each with its
+    95% interval. The four species whose trend survives FDR control have bold labels."""
+    d = naturecounts_comparison().dropna(subset=["pct_per_year_nc"]).sort_values("pct_per_year", ascending=False)
+    d = d.reset_index(drop=True)
+    fig, ax = plt.subplots(figsize=(7.8, 7.4))
+    ax.axvline(0, color="#9E9E9E", lw=1.2, zorder=1)
+    off = 0.2                                   # ours sits just above the species line, NatureCounts just below
+    for i, r in d.iterrows():
+        y = -i
+        if i % 2 == 0:
+            ax.axhspan(y - 0.5, y + 0.5, color="#F3F3F3", zorder=0, lw=0)
+        for dy, est, lo, hi, color, marker in [
+                (off, r.pct_per_year, r.ci_lo, r.ci_hi, MODEL, "o"),
+                (-off, r.pct_per_year_nc, r.ci_lo_nc, r.ci_hi_nc, INK, "D")]:
+            ax.plot([lo, hi], [y + dy] * 2, color=color, lw=2.6, solid_capstyle="round", zorder=2)
+            ax.scatter(est, y + dy, marker=marker, s=80 if marker == "o" else 55, color=color, zorder=3)
+    ax.set_yticks([-i for i in range(len(d))], [NC_NAME.get(sp, sp) for sp in d.species])
+    for lab, sig in zip(ax.get_yticklabels(), d.survives_fdr_5pct):
+        lab.set_fontsize(16)
+        lab.set_color(INK)
+        lab.set_fontweight("bold" if sig else "normal")
+    ax.set_ylim(-len(d) + 0.5, 0.5)
+    ax.set_xlabel("Trend, % per year (95% interval)", fontsize=17)
+    ax.tick_params(axis="x", labelsize=15)
+    ax.grid(axis="y", visible=False)
+    ax.legend(handles=[Line2D([], [], marker="o", ls="-", lw=2.6, color=MODEL, ms=9, label="Dauphin Island (ours)"),
+                       Line2D([], [], marker="D", ls="-", lw=2.6, color=INK, ms=7, label="NatureCounts")],
+              loc="upper center", bbox_to_anchor=(0.4, -0.1), ncol=2, frameon=False, fontsize=15)
+    save(fig, "naturecounts_comparison.png")
+    return d
+
+
 if __name__ == "__main__":
     fig_naive_trap()
     fig_naive_trap_spring()
@@ -358,3 +425,4 @@ if __name__ == "__main__":
     d = fig_slope()
     print(d.round(1).to_string())
     fig_ontario()
+    fig_naturecounts()
