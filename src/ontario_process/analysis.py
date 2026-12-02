@@ -59,6 +59,10 @@ def sample_size_experiment(df: pd.DataFrame, season: str, fractions=(1.0, 0.5, 0
     which is part of what is being measured. One row per fraction and repeat.
     """
     d = _prepared(df, season, habitat, spec)
+    # Subsets are picked by row position, so fix the row order first: the database can return rows in a
+    # different order on another machine or after a rebuild, and the same seed would then pick other checklists.
+    if len(d):
+        d = d.sort_values("checklist_id", kind="stable").reset_index(drop=True)
     rows = []
     for frac in fractions:
         for rep in range(reps):
